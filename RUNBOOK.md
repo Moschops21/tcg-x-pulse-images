@@ -55,10 +55,15 @@ queries per area (mode "extended" when thin or breaking) and WebFetch key pages 
 Never quote articles, never invent news.
 
 ## Captions (always include £ prices)
-X (under 270 characters): "UK Pokémon TCG <Edition> · <date>", a blank line, the top news story with a % and £ price
-(e.g. "PSA stopped grading English gold Megas: Mega Charizard X ex PSA 9 +80% to £340."), a blank line, one raw line and one
-sealed line with % and £ (e.g. "Raw: Groudon Cracked Ice +143% to £16.75. Sealed: Greninja ex Box +41% to £51.38."),
-a blank line, "Not financial advice. Data: PulseTCG.", then #PokemonTCG #PokemonUK #TCGMarket.
+X caption = an ANALYTIC REVIEW of the period, not a list (MUST be ≤ 275 characters; count with Python len() and trim):
+- Line 1: "UK Pokémon TCG <Edition> · <date>".
+- Para 2: the main story and what it did to prices, as cause → effect with numbers and a £ price
+  (e.g. "PSA ending English gold Mega grading split the market: slabs +44–80% (MCX ex PSA 9 £340), raw only +3–11%.").
+- Para 3: the second theme in one line: what else moved and why (e.g. "30th Anniv promos sliding (Ditto −34%).
+  Black Friday dragging new sealed; older packs firming."). Daily = yesterday's news + this week's moves;
+  weekly = the week's trend + one thing to watch next week; monthly = the month's trend + the outlook for the new month.
+- Last lines: "NFA · Data: PulseTCG" then "#PokemonTCG".
+Use short forms to fit (MCX = Mega Charizard X, ETB, PC = Pokémon Center, SIR, IR). Explain, don't just report.
 Instagram (if connected): the same lines plus 1–2 more movers with £ prices and 5–8 hashtags.
 Alt text for each image lists the items with % and £.
 
