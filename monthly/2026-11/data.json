@@ -1,0 +1,366 @@
+{
+ "edition": "Monthly Pulse",
+ "stem": "uk-pokemon-monthly-2026-11",
+ "date": "November 2026",
+ "footer": "Data: PulseTCG · Not financial advice",
+ "lead_sub": "The news that moved the UK market this month",
+ "news": [
+  {
+   "when": "25 Nov",
+   "source": "wargamer.com",
+   "headline": "PSA stops grading English gold Megas",
+   "impact": "Mega Charizard X ex PSA 9 up 59% to £340 this month.",
+   "tone": "up"
+  },
+  {
+   "when": "6 Nov",
+   "source": "gamesradar.com",
+   "headline": "Delta Reign launches: prices settle",
+   "impact": "Mega Rayquaza ex gold −52% to £156. Packs −58%.",
+   "tone": "down"
+  },
+  {
+   "when": "9 Nov",
+   "source": "kantopost.com",
+   "headline": "PC UK ships delayed 30th Celebration orders",
+   "impact": "30th PC ETB −37% to £121 as orders land.",
+   "tone": "down"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "board",
+   "title": "Raw",
+   "accent": "cards",
+   "subtitle": "English · £10+ · 10+ sales · 30-day change",
+   "up": [
+    {
+     "name": "Groudon Cracked Ice",
+     "price": 16.75,
+     "change": 179.17,
+     "sales": 15
+    },
+    {
+     "name": "Bulbasaur Pokémon Day",
+     "price": 29.04,
+     "change": 60.44,
+     "sales": 28
+    },
+    {
+     "name": "Latias ex UR",
+     "price": 10.78,
+     "change": 55.11,
+     "sales": 76
+    },
+    {
+     "name": "Ditto XY40 promo",
+     "price": 84.85,
+     "change": 55.01,
+     "sales": 12
+    },
+    {
+     "name": "Enamorus prerelease",
+     "price": 15.27,
+     "change": 38.32,
+     "sales": 23
+    },
+    {
+     "name": "Electrode Base Unl.",
+     "price": 10.02,
+     "change": 28.46,
+     "sales": 11
+    },
+    {
+     "name": "Mewtwo EX XY107",
+     "price": 11.0,
+     "change": 25.86,
+     "sales": 13
+    },
+    {
+     "name": "Latios IR",
+     "price": 24.37,
+     "change": 22.34,
+     "sales": 43
+    }
+   ],
+   "down": [
+    {
+     "name": "Pikachu ex MEP107",
+     "price": 45.07,
+     "change": -84.98,
+     "sales": 17
+    },
+    {
+     "name": "Umbreon ex MEP110",
+     "price": 69.08,
+     "change": -69.9,
+     "sales": 55
+    },
+    {
+     "name": "Pikachu ex MEP109",
+     "price": 36.4,
+     "change": -66.84,
+     "sales": 34
+    },
+    {
+     "name": "Groudon IR",
+     "price": 12.19,
+     "change": -61.29,
+     "sales": 450
+    },
+    {
+     "name": "Mega Rayquaza ex MHR",
+     "price": 156.35,
+     "change": -51.57,
+     "sales": 247
+    },
+    {
+     "name": "Mega Golisopod ex SIR",
+     "price": 17.67,
+     "change": -45.91,
+     "sales": 193
+    },
+    {
+     "name": "Nidorina 30th PC",
+     "price": 23.39,
+     "change": -45.16,
+     "sales": 44
+    },
+    {
+     "name": "Mega Rayquaza ex SIR",
+     "price": 193.07,
+     "change": -44.87,
+     "sales": 430
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Graded",
+   "accent": "cards",
+   "subtitle": "English · £20+ · 10+ sales · 30-day change",
+   "up": [
+    {
+     "name": "Mega Charizard X ex",
+     "grade": "PSA 9",
+     "price": 340.06,
+     "change": 59.24,
+     "sales": 33
+    },
+    {
+     "name": "Zacian Amazing Rare",
+     "grade": "PSA 10",
+     "price": 67.39,
+     "change": 31.49,
+     "sales": 10
+    },
+    {
+     "name": "Ancient Mew",
+     "grade": "ACE 8",
+     "price": 97.81,
+     "change": 25.74,
+     "sales": 10
+    },
+    {
+     "name": "Froakie IR",
+     "grade": "ACE 10",
+     "price": 27.88,
+     "change": 25.7,
+     "sales": 27
+    },
+    {
+     "name": "Gengar ex UR",
+     "grade": "ACE 10",
+     "price": 100.31,
+     "change": 22.97,
+     "sales": 16
+    },
+    {
+     "name": "Snorlax VMAX",
+     "grade": "ACE 10",
+     "price": 113.43,
+     "change": 21.39,
+     "sales": 12
+    },
+    {
+     "name": "Mega Sharpedo ex SIR",
+     "grade": "PSA 10",
+     "price": 55.99,
+     "change": 20.82,
+     "sales": 10
+    },
+    {
+     "name": "Pikachu 30th Cel.",
+     "grade": "ACE 10",
+     "price": 52.49,
+     "change": 20.75,
+     "sales": 13
+    }
+   ],
+   "down": [
+    {
+     "name": "Pikachu & Zekrom-GX",
+     "grade": "ACE 10",
+     "price": 48.92,
+     "change": -44.19,
+     "sales": 31
+    },
+    {
+     "name": "N Ultra Rare",
+     "grade": "ACE 10",
+     "price": 29.69,
+     "change": -38.53,
+     "sales": 12
+    },
+    {
+     "name": "Gengar ex SIR",
+     "grade": "ACE 10",
+     "price": 91.43,
+     "change": -35.35,
+     "sales": 106
+    },
+    {
+     "name": "Shining Celebi",
+     "grade": "ACE 10",
+     "price": 45.14,
+     "change": -35.29,
+     "sales": 23
+    },
+    {
+     "name": "Mew G/RGB promo",
+     "grade": "ACE 10",
+     "price": 2782.77,
+     "change": -32.02,
+     "sales": 12
+    },
+    {
+     "name": "Mew ex FR",
+     "grade": "ACE 9",
+     "price": 38.45,
+     "change": -31.53,
+     "sales": 16
+    },
+    {
+     "name": "Charmander MEP038",
+     "grade": "PSA 10",
+     "price": 59.14,
+     "change": -30.67,
+     "sales": 10
+    },
+    {
+     "name": "Chimchar MEP041",
+     "grade": "PSA 10",
+     "price": 33.68,
+     "change": -30.31,
+     "sales": 11
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Sealed",
+   "accent": "product",
+   "subtitle": "English · £5+ · 10+ sales · 30-day change",
+   "up": [
+    {
+     "name": "Unbroken Bonds pack",
+     "price": 76.73,
+     "change": 79.49,
+     "sales": 10
+    },
+    {
+     "name": "Holiday Calendar 2024",
+     "price": 87.38,
+     "change": 76.56,
+     "sales": 13
+    },
+    {
+     "name": "Battle Arena Rayquaza GX",
+     "price": 43.21,
+     "change": 49.36,
+     "sales": 17
+    },
+    {
+     "name": "30th Cel. Greninja ex Box",
+     "price": 51.38,
+     "change": 38.38,
+     "sales": 434
+    },
+    {
+     "name": "Evolving Powers Prem Coll",
+     "price": 103.26,
+     "change": 35.53,
+     "sales": 52
+    },
+    {
+     "name": "Houndoom ex Battle Deck",
+     "price": 12.63,
+     "change": 29.54,
+     "sales": 11
+    },
+    {
+     "name": "Mega Lucario League Deck",
+     "price": 19.3,
+     "change": 25.81,
+     "sales": 18
+    },
+    {
+     "name": "Vivid Voltage pack",
+     "price": 8.05,
+     "change": 21.23,
+     "sales": 10
+    }
+   ],
+   "down": [
+    {
+     "name": "Delta Reign pack",
+     "price": 5.29,
+     "change": -57.98,
+     "sales": 99
+    },
+    {
+     "name": "Det. Pikachu Case File",
+     "price": 81.32,
+     "change": -41.53,
+     "sales": 13
+    },
+    {
+     "name": "30th Cel. PC ETB",
+     "price": 120.96,
+     "change": -36.91,
+     "sales": 1108
+    },
+    {
+     "name": "30th Cel. Figure Coll. Mew",
+     "price": 48.33,
+     "change": -36.8,
+     "sales": 514
+    },
+    {
+     "name": "Delta Reign ETB",
+     "price": 61.12,
+     "change": -35.76,
+     "sales": 1234
+    },
+    {
+     "name": "30th Cel. Classic Pack",
+     "price": 63.77,
+     "change": -33.28,
+     "sales": 111
+    },
+    {
+     "name": "30th Cel. Figure Mewtwo",
+     "price": 48.62,
+     "change": -31.44,
+     "sales": 454
+    },
+    {
+     "name": "Delta Reign PC ETB",
+     "price": 105.46,
+     "change": -28.36,
+     "sales": 491
+    }
+   ]
+  }
+ ]
+}
