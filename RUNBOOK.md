@@ -55,8 +55,9 @@ queries per area (mode "extended" when thin or breaking) and WebFetch key pages 
 Never quote articles, never invent news.
 
 ## Captions (always include £ prices)
-X (under 270 characters): "UK Pokémon TCG <Edition> · <date>", a blank line, the top story with a % and a £ price
-(e.g. "Mega Charizard X ex PSA 9 +80% to £340"), a blank line, one sealed or faller line with % and £,
+X (under 270 characters): "UK Pokémon TCG <Edition> · <date>", a blank line, the top news story with a % and £ price
+(e.g. "PSA stopped grading English gold Megas: Mega Charizard X ex PSA 9 +80% to £340."), a blank line, one raw line and one
+sealed line with % and £ (e.g. "Raw: Groudon Cracked Ice +143% to £16.75. Sealed: Greninja ex Box +41% to £51.38."),
 a blank line, "Not financial advice. Data: PulseTCG.", then #PokemonTCG #PokemonUK #TCGMarket.
 Instagram (if connected): the same lines plus 1–2 more movers with £ prices and 5–8 hashtags.
 Alt text for each image lists the items with % and £.
