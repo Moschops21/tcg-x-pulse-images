@@ -3,7 +3,7 @@
  "stem": "uk-pokemon-daily-2026-11-27",
  "date": "Fri 27 Nov 2026",
  "footer": "@PBSTUKTrends · Data: PulseTCG · Not financial advice",
- "lead_sub": "What moved the UK market, and why",
+ "lead_sub": "The news moving the UK market",
  "news": [
   {
    "when": "25 Nov",
@@ -30,17 +30,116 @@
  "slides": [
   {
    "kind": "board",
-   "title": "Card",
-   "accent": "movers",
-   "subtitle": "Raw & graded · £10+ · 3+ sales · 7-day change",
+   "title": "Raw",
+   "accent": "cards",
+   "subtitle": "English · £10+ · 3+ sales · 7-day change",
    "up": [
     {
      "name": "Groudon Cracked Ice",
-     "grade": "Raw NM",
      "price": 16.75,
      "change": 142.75,
      "sales": 5
     },
+    {
+     "name": "Fennekin PC promo",
+     "price": 11.48,
+     "change": 28.84,
+     "sales": 4
+    },
+    {
+     "name": "Jacinthe SIR",
+     "price": 20.95,
+     "change": 24.04,
+     "sales": 7
+    },
+    {
+     "name": "Levincia Hyper Rare",
+     "price": 12.46,
+     "change": 22.16,
+     "sales": 6
+    },
+    {
+     "name": "Aarune SIR",
+     "price": 17.98,
+     "change": 22.15,
+     "sales": 27
+    },
+    {
+     "name": "Hop's Snorlax prerelease",
+     "price": 26.28,
+     "change": 22.12,
+     "sales": 3
+    },
+    {
+     "name": "Mega Sharpedo ex SIR",
+     "price": 19.02,
+     "change": 20.69,
+     "sales": 8
+    },
+    {
+     "name": "Bulbasaur ME stamp",
+     "price": 25.29,
+     "change": 19.41,
+     "sales": 3
+    }
+   ],
+   "down": [
+    {
+     "name": "Ditto 30th Anniv.",
+     "price": 15.41,
+     "change": -33.92,
+     "sales": 49
+    },
+    {
+     "name": "Ethan's Typhlosion IR",
+     "price": 14.62,
+     "change": -31.3,
+     "sales": 12
+    },
+    {
+     "name": "Pikachu ex MEP109",
+     "price": 36.4,
+     "change": -25.96,
+     "sales": 7
+    },
+    {
+     "name": "Nidorina 30th PC",
+     "price": 23.39,
+     "change": -25.01,
+     "sales": 28
+    },
+    {
+     "name": "Pikachu ex MEP107",
+     "price": 45.07,
+     "change": -24.98,
+     "sales": 5
+    },
+    {
+     "name": "Mega Gengar ex MAR",
+     "price": 26.28,
+     "change": -23.4,
+     "sales": 20
+    },
+    {
+     "name": "Shaymin Prism Star",
+     "price": 14.87,
+     "change": -21.24,
+     "sales": 3
+    },
+    {
+     "name": "Fraxure IR",
+     "price": 16.43,
+     "change": -20.97,
+     "sales": 3
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Graded",
+   "accent": "cards",
+   "subtitle": "English · £20+ · 3+ sales · 7-day change",
+   "up": [
     {
      "name": "Mega Charizard X ex",
      "grade": "PSA 9",
@@ -77,91 +176,92 @@
      "sales": 3
     },
     {
-     "name": "Pikachu ex SAR (CN)",
-     "grade": "Raw NM",
-     "price": 17.11,
-     "change": 33.67,
-     "sales": 5
-    },
-    {
      "name": "Mega Greninja ex",
      "grade": "PSA 10",
      "price": 610.59,
      "change": 30.8,
      "sales": 5
+    },
+    {
+     "name": "Mega Greninja ex",
+     "grade": "ACE 10",
+     "price": 259.63,
+     "change": 25.79,
+     "sales": 3
+    },
+    {
+     "name": "Mega Charizard Y ex",
+     "grade": "PSA 9",
+     "price": 267.99,
+     "change": 23.7,
+     "sales": 9
     }
    ],
    "down": [
     {
-     "name": "Ditto 30th Anniv.",
-     "grade": "Raw NM",
-     "price": 15.41,
-     "change": -33.92,
-     "sales": 49
+     "name": "Mega Kangaskhan ex SIR",
+     "grade": "ACE 10",
+     "price": 48.51,
+     "change": -21.13,
+     "sales": 4
     },
     {
-     "name": "Zekrom CHR (JP)",
+     "name": "Reuniclus SVP212",
      "grade": "ACE 10",
-     "price": 21.6,
-     "change": -33.6,
+     "price": 20.16,
+     "change": -19.33,
      "sales": 3
     },
     {
-     "name": "Ethan's Typhlosion IR",
-     "grade": "Raw NM",
-     "price": 14.62,
-     "change": -31.3,
-     "sales": 12
+     "name": "Mega Starmie ex SIR",
+     "grade": "ACE 10",
+     "price": 42.79,
+     "change": -19.02,
+     "sales": 3
     },
     {
      "name": "Pikachu ex MEP109",
-     "grade": "Raw NM",
-     "price": 36.4,
-     "change": -25.96,
-     "sales": 7
-    },
-    {
-     "name": "Nidorina 30th PC",
-     "grade": "Raw NM",
-     "price": 23.39,
-     "change": -25.01,
-     "sales": 28
-    },
-    {
-     "name": "Pikachu ex MEP107",
-     "grade": "Raw NM",
-     "price": 45.07,
-     "change": -24.98,
-     "sales": 5
-    },
-    {
-     "name": "Frogadier (JP)",
      "grade": "ACE 10",
-     "price": 19.03,
-     "change": -23.85,
+     "price": 113.24,
+     "change": -18.4,
      "sales": 3
     },
     {
-     "name": "Mega Gengar ex MAR",
-     "grade": "Raw NM",
-     "price": 26.28,
-     "change": -23.4,
-     "sales": 20
+     "name": "Shining Celebi",
+     "grade": "ACE 10",
+     "price": 45.14,
+     "change": -18.31,
+     "sales": 5
+    },
+    {
+     "name": "Mew ex SIR",
+     "grade": "ACE 10",
+     "price": 94.99,
+     "change": -17.67,
+     "sales": 22
+    },
+    {
+     "name": "Jessie & James",
+     "grade": "ACE 10",
+     "price": 76.72,
+     "change": -17.32,
+     "sales": 3
+    },
+    {
+     "name": "Ancient Mew",
+     "grade": "ACE 9",
+     "price": 140.6,
+     "change": -17.1,
+     "sales": 6
     }
    ]
   },
   {
    "kind": "board",
    "title": "Sealed",
-   "accent": "movers",
-   "subtitle": "£5+ · 3+ sales · 7-day change",
+   "accent": "product",
+   "subtitle": "English · £5+ · 3+ sales · 7-day change",
    "up": [
-    {
-     "name": "S&S Family Card Game",
-     "price": 19.52,
-     "change": 125.4,
-     "sales": 3
-    },
     {
      "name": "30th Cel. Greninja ex Box",
      "price": 51.38,
@@ -173,12 +273,6 @@
      "price": 27.96,
      "change": 27.32,
      "sales": 4
-    },
-    {
-     "name": "Snorlax SVP051 promo",
-     "price": 29.93,
-     "change": 26.71,
-     "sales": 9
     },
     {
      "name": "Phantasmal Flames pack",
@@ -193,37 +287,31 @@
      "sales": 3
     },
     {
-     "name": "Shining Ho-Oh SM70 promo",
-     "price": 55.55,
-     "change": 20.92,
-     "sales": 3
-    },
-    {
      "name": "Zarude 2-pack blister",
      "price": 13.61,
      "change": 19.18,
      "sales": 6
+    },
+    {
+     "name": "Paradox Rift pack",
+     "price": 7.7,
+     "change": 17.2,
+     "sales": 3
+    },
+    {
+     "name": "Machamp checklane blister",
+     "price": 14.34,
+     "change": 15.46,
+     "sales": 4
+    },
+    {
+     "name": "Chaos Rising pack",
+     "price": 5.81,
+     "change": 13.48,
+     "sales": 7
     }
    ],
    "down": [
-    {
-     "name": "Pikachu ex MEP109 promo",
-     "price": 38.98,
-     "change": -51.63,
-     "sales": 25
-    },
-    {
-     "name": "Mewtwo V SWSH229 promo",
-     "price": 7.34,
-     "change": -35.44,
-     "sales": 6
-    },
-    {
-     "name": "11th Movie Comm. Set",
-     "price": 25.1,
-     "change": -29.61,
-     "sales": 4
-    },
     {
      "name": "Evolving Powers Prem. Coll.",
      "price": 103.26,
@@ -231,60 +319,46 @@
      "sales": 7
     },
     {
-     "name": "Nidorina 30th PC promo",
-     "price": 24.78,
-     "change": -24.57,
-     "sales": 55
-    },
-    {
-     "name": "Mimikyu SVP075 promo",
-     "price": 12.24,
-     "change": -20.93,
+     "name": "Obsidian Flames half box",
+     "price": 131.45,
+     "change": -16.7,
      "sales": 5
     },
     {
-     "name": "25th Anniv. JP promo pack",
-     "price": 41.81,
-     "change": -19.61,
+     "name": "Deck Crafter's (Meowth ex)",
+     "price": 10.12,
+     "change": -15.88,
+     "sales": 5
+    },
+    {
+     "name": "Vivid Voltage ETB",
+     "price": 116.08,
+     "change": -15.22,
+     "sales": 5
+    },
+    {
+     "name": "Cyclizar ex Box",
+     "price": 30.16,
+     "change": -14.56,
      "sales": 3
     },
     {
-     "name": "Gem Pack Vol 3 box",
-     "price": 44.38,
-     "change": -18.66,
+     "name": "Brilliant Stars PC ETB",
+     "price": 144.27,
+     "change": -14.55,
+     "sales": 12
+    },
+    {
+     "name": "Delta Reign ETB",
+     "price": 61.12,
+     "change": -14.3,
+     "sales": 183
+    },
+    {
+     "name": "Mega Forces Tin (Darkrai)",
+     "price": 25.8,
+     "change": -13.97,
      "sales": 5
-    }
-   ]
-  },
-  {
-   "kind": "watch",
-   "title": "Market",
-   "accent": "read",
-   "subtitle": "What to do with it",
-   "items": [
-    {
-     "tag": "Don't chase",
-     "tone": "warn",
-     "name": "PSA-graded gold Megas",
-     "why": "Up 20–80% in days on thin sales."
-    },
-    {
-     "tag": "Watch",
-     "tone": "neutral",
-     "name": "Raw English gold Megas",
-     "why": "PSA won't grade them now. Up just 3–11%."
-    },
-    {
-     "tag": "Buy-watch",
-     "tone": "up",
-     "name": "Prismatic Evolutions ETB",
-     "why": "Up 7% on 79 sales, steady through Black Friday."
-    },
-    {
-     "tag": "Careful",
-     "tone": "down",
-     "name": "30th Anniversary promos",
-     "why": "Supply still landing. Tins due 4 Dec."
     }
    ]
   }

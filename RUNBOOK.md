@@ -11,21 +11,24 @@ Editions: **Daily Pulse**, **Weekly Pulse**, **Monthly Pulse**.
 - Keep each image light: one idea per image, short lines. If render.py prints OVERFLOW, cut text.
 - Branding: logo.png (the PBSTUK logo) is drawn in every header and large on the cover; the footer always starts with @PBSTUKTrends (render.py adds it). Not financial advice wording stays in the footer.
 
-## The 4 images
-1. **Cover + news** (`news`, max 3 items): `when`, `source`, `headline` (≤45 chars), `impact` (≤60 chars), `tone` up/down/warn/neutral.
-   If there is no real news, use 1–2 items summarising the biggest market moves instead.
-2. **Card movers** (`kind: "board"`): **8 rising and 8 falling** single cards, raw AND graded mixed (include both
-   wherever the data allows). Filters: £10+, 3+ sales in 7d (daily); 5+ sales in 7d (weekly); 10+ sales in 30d (monthly).
-   Use run_market_screen (productType cards, price {min:10}, volume7d/volume30d min, sortBy trend7d/trend30d, desc and asc).
-   Each row: name (≤22 chars), grade ("Raw NM", "PSA 10", "ACE 10", "CGC 9.5"...), price, change, sales. No sparklines.
-3. **Sealed movers** (`kind: "board"`): **8 rising and 8 falling** sealed products, £5+ with the same sales minimums.
-   Each row: name (≤26 chars), price, change, sales (no grade).
-4. **Market read** (`kind: "watch"`): 4 items, tags from DON'T CHASE / WATCH / BUY-WATCH / HOLD / CAREFUL / SELL-WATCH,
-   one-line `why` (≤55 chars). Ground each in the data or news above.
+## The 4 images (ENGLISH PRODUCT ONLY)
+Every product on every image must be English (run_market_screen languages ["English"]). No Japanese, Chinese or other languages.
+1. **News + what's affecting the market** (top-level `news`, max 3 items): `when`, `source`, `headline` (≤45 chars),
+   `impact` (≤60 chars, with a % or £ figure), `tone` up/down/warn/neutral. If there is no real news, use 1–2 items
+   explaining the biggest market moves.
+2. **Raw cards** (`kind: "board"`, title "Raw", accent "cards"): 8 rising + 8 falling raw English cards
+   (excludeGraded true, price {min:10}). Rows: name (≤22 chars), price, change, sales. No grade field.
+3. **Graded cards** (`kind: "board"`, title "Graded", accent "cards"): 8 rising + 8 falling graded English cards
+   (price {min:20}; screen without excludeGraded and keep only rows where `grading` is not null). Rows: name (≤22 chars),
+   grade ("PSA 10", "ACE 9", "CGC 9.5", "BGS 8.5"), price, change, sales.
+4. **Sealed product** (`kind: "board"`, title "Sealed", accent "product"): 8 rising + 8 falling English sealed products,
+   price {min:5}. EXCLUDE sealed promo cards: drop any row whose name ends in "(Sealed)" or whose set name contains "Promos".
+   Rows: name (≤26 chars), price, change, sales.
+Sales minimums: 3+ in 7 days (daily), 5+ in 7 days (weekly; graded may drop to 3+ if fewer than 8 qualify),
+10+ in 30 days (monthly; graded may drop to 5+). If fewer than 8 qualify, lower the sales minimum one step and note it in the
+subtitle, never pad with non-English or sealed promo cards.
 
-Data sources (PulseTCG): get_published_report slugs `price-movements-7d-cards-gainers`, `-fallers`,
-`price-movements-7d-sealed-gainers`, `-fallers`, `momentum`, `best-sellers`; run_market_screen for 30d windows;
-get_price_history for sparklines.
+Data source (PulseTCG): run_market_screen with game pokemon, languages ["English"], sortBy trend7d (or trend30d monthly), desc for risers and asc for fallers.
 
 ## Build
 Use `daily/2026-11-27/data.json` as the exact template. Set `edition`, `stem`
