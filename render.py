@@ -97,6 +97,19 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .cvi{display:grid;grid-template-columns:64px 1fr;gap:22px;align-items:center;padding:24px 28px}
 .cvi .ic{width:64px;height:64px;border-radius:18px}
 .cvi p{font-size:31px;font-weight:700;line-height:1.25}
+.cv2 .ed{font-size:118px;font-weight:900;letter-spacing:-.045em;line-height:1;margin-top:40px}
+.cv2 .ed em{font-style:normal;background:linear-gradient(90deg,#fff1a6,#ffcb05 45%,#ff9f1a);-webkit-background-clip:text;color:transparent}
+.cv2 .ekg{top:120px;height:200px;opacity:.6}
+.cv2 .news{margin-top:34px}
+.cv2 .ni{padding:22px 26px}
+.mv h3{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin:30px 0 14px}
+.mv h3 i{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+.mv .rows{margin-top:0;gap:12px}
+.mv .row{grid-template-columns:1fr 150px 190px;padding:18px 24px;gap:20px}
+.mv .nm{font-size:29px}
+.mv .meta{margin-top:8px}
+.mv .chg{font-size:40px}
+.mv .pr{font-size:20px;margin-top:8px}
 .swipe{position:absolute;right:72px;bottom:118px;z-index:1;font-size:24px;font-weight:900;letter-spacing:.1em;color:#0a1028;background:#ffcb05;padding:14px 26px;border-radius:999px;box-shadow:0 8px 30px rgba(255,203,5,.35)}
 """
 
@@ -177,8 +190,18 @@ def build(d):
     ekg = ('<svg class="ekg" viewBox="0 0 1080 260" preserveAspectRatio="none"><defs><filter id="bl"><feGaussianBlur stdDeviation="6"/></filter></defs>'
            '<polyline points="0,150 600,150 650,150 690,90 730,220 790,20 840,170 880,150 1080,150" fill="none" stroke="#ffcb05" stroke-opacity=".55" stroke-width="10" filter="url(#bl)"/>'
            '<polyline points="0,150 600,150 650,150 690,90 730,220 790,20 840,170 880,150 1080,150" fill="none" stroke="#ffe680" stroke-opacity=".5" stroke-width="3"/></svg>')
-    cov = "".join(f'<div class="cvi glass">{icon(c["tone"], 30)}<p>{E(c["text"])}</p></div>' for c in d["cover"])
-    pages = [frame(f'{ekg}<div class="z"><div class="ed1">{E(first)}</div><div class="ed2">{E(rest[0] if rest else "")}</div></div>'
+    cov = "".join(f'<div class="cvi glass">{icon(c["tone"], 30)}<p>{E(c["text"])}</p></div>' for c in d.get("cover", []))
+    if d.get("news"):
+        items = "".join(
+            f'<div class="ni glass"><div><div class="when">{E(it["when"])}</div><div class="src">{E(it["source"])}</div></div>'
+            f'<div><div class="nh">{E(it["headline"])}</div><div class="imp"><b style="background:{TONE[it["tone"]]}22;color:{TONE[it["tone"]]}">'
+            f'{"▲" if it["tone"] == "up" else "▼" if it["tone"] == "down" else "!" if it["tone"] == "warn" else "●"}</b><span>{E(it["impact"])}</span></div></div></div>'
+            for it in d["news"])
+        pages = [frame(f'{ekg}<div class="z"><div class="ed">{E(first)} <em>{E(rest[0] if rest else "")}</em></div>'
+                       f'<div class="sub">{E(d.get("lead_sub", "What moved the UK market, and why"))}</div></div>'
+                       f'<div class="news z">{items}</div><div class="swipe">SWIPE →</div>', d, 1, total, "rgba(124,196,255,.16)", "cv2")]
+    else:
+      pages = [frame(f'{ekg}<div class="z"><div class="ed1">{E(first)}</div><div class="ed2">{E(rest[0] if rest else "")}</div></div>'
                    f'<div class="cvl z">{cov}</div><div class="swipe">SWIPE →</div>', d, 1, total, "rgba(124,196,255,.16)", "cv")]
     for k, s in enumerate(d["slides"], start=2):
         if s["kind"] == "list":
@@ -191,6 +214,15 @@ def build(d):
                 for i, r in enumerate(s["rows"], 1))
             body = title(s, t, c2) + f'<div class="rows z">{rows}</div>'
             glow = f"{t}30"
+        elif s["kind"] == "movers":
+            def half(rows, tone, label, sym):
+                t = TONE[tone]
+                rr = "".join(
+                    f'<div class="row glass" style="--t:{t}"><div><div class="nm">{E(r["name"])}</div><div class="meta">{grade(r.get("grade"))}<span class="dt">{E(r.get("detail", ""))}</span></div></div>'
+                    f'{spark(r.get("spark"), t, 150, 54)}<div class="rt"><div class="chg">{pct(r["change"])}</div><div class="pr">{money(r["price"])}{sales(r)}</div></div></div>' for r in rows)
+                return f'<h3 style="color:{t}"><i style="background:{t}22">{sym}</i>{label}</h3><div class="rows">{rr}</div>'
+            body = title(s, "#ffe680", "#ffb800") + f'<div class="mv z">{half(s["up"], "up", "Rising", "▲")}{half(s["down"], "down", "Falling", "▼")}</div>'
+            glow = "rgba(52,224,138,.14)"
         elif s["kind"] == "split":
             def col(rows, tone, label, sym):
                 t = TONE[tone]
