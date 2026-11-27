@@ -29,11 +29,11 @@ Sales minimums: 3+ in 7 days (daily), 5+ in 7 days (weekly; graded may drop to 3
 subtitle, never pad with non-English or sealed promo cards.
 
 **Price line on every row (required).** Each board row needs `"spark"`: the daily values from
-get_price_history (period "30d" for daily/weekly, "90d" for monthly) using the row's productId. That is 48 lookups;
+get_price_history (period "7d" for DAILY, "30d" for WEEKLY, "90d" for MONTHLY) using the row's productId. That is 48 lookups;
 PulseTCG rate-limits, so call at most 8 at a time and, if it answers "busy" or "a lot of lookups", wait about 60 seconds
 (e.g. `sleep 60` in Bash) and retry the failed ones. Write each list into data.json as soon as it arrives. render.py prints
 `NOSPARK <names>` for any board missing lines; that counts as a failure, so fetch them and render again. render.py adds
-"· line = 30 days" (or 90 days) to the board subtitles automatically.
+"· line = 7 days" / "30 days" / "90 days" to the board subtitles automatically.
 
 Data source (PulseTCG): run_market_screen with game pokemon, languages ["English"], sortBy trend7d (or trend30d monthly), desc for risers and asc for fallers.
 

@@ -295,7 +295,7 @@ def prep(d):
         if miss:
             missing[k] = miss
         n = max((len(r.get("spark") or []) for r in rows), default=0)
-        legend = "line = 90 days" if n > 45 else "line = 30 days"
+        legend = "line = 90 days" if n > 45 else ("line = 7 days" if n <= 10 else "line = 30 days")
         if "line =" not in sl.get("subtitle", ""):
             sl["subtitle"] = (sl.get("subtitle", "") + " · " + legend).strip(" ·")
     return missing
