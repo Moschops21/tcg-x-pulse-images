@@ -17,16 +17,23 @@ Every product on every image must be English (run_market_screen languages ["Engl
    `impact` (≤60 chars, with a % or £ figure), `tone` up/down/warn/neutral. If there is no real news, use 1–2 items
    explaining the biggest market moves.
 2. **Raw cards** (`kind: "board"`, title "Raw", accent "cards"): 8 rising + 8 falling raw English cards
-   (excludeGraded true, price {min:10}). Rows: name (≤22 chars), price, change, sales. No grade field.
+   (excludeGraded true, price {min:10}). Rows: name (≤26 chars), price, change, sales, spark. No grade field.
 3. **Graded cards** (`kind: "board"`, title "Graded", accent "cards"): 8 rising + 8 falling graded English cards
-   (price {min:20}; screen without excludeGraded and keep only rows where `grading` is not null). Rows: name (≤22 chars),
+   (price {min:20}; screen without excludeGraded and keep only rows where `grading` is not null). Rows: name (≤26 chars), spark,
    grade ("PSA 10", "ACE 9", "CGC 9.5", "BGS 8.5"), price, change, sales.
 4. **Sealed product** (`kind: "board"`, title "Sealed", accent "product"): 8 rising + 8 falling English sealed products,
    price {min:5}. EXCLUDE sealed promo cards: drop any row whose name ends in "(Sealed)" or whose set name contains "Promos".
-   Rows: name (≤26 chars), price, change, sales.
+   Rows: name (≤28 chars), price, change, sales, spark.
 Sales minimums: 3+ in 7 days (daily), 5+ in 7 days (weekly; graded may drop to 3+ if fewer than 8 qualify),
 10+ in 30 days (monthly; graded may drop to 5+). If fewer than 8 qualify, lower the sales minimum one step and note it in the
 subtitle, never pad with non-English or sealed promo cards.
+
+**Price line on every row (required).** Each board row needs `"spark"`: the daily values from
+get_price_history (period "30d" for daily/weekly, "90d" for monthly) using the row's productId. That is 48 lookups;
+PulseTCG rate-limits, so call at most 8 at a time and, if it answers "busy" or "a lot of lookups", wait about 60 seconds
+(e.g. `sleep 60` in Bash) and retry the failed ones. Write each list into data.json as soon as it arrives. render.py prints
+`NOSPARK <names>` for any board missing lines; that counts as a failure, so fetch them and render again. render.py adds
+"· line = 30 days" (or 90 days) to the board subtitles automatically.
 
 Data source (PulseTCG): run_market_screen with game pokemon, languages ["English"], sortBy trend7d (or trend30d monthly), desc for risers and asc for fallers.
 

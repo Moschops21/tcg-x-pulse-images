@@ -115,14 +115,15 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .bd>div{min-width:0}
 .bd h3{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
 .bd h3 i{font-style:normal;font-size:16px;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center}
-.bro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;height:82px;padding:0 16px 0 22px;border-radius:18px;margin-bottom:10px;position:relative;overflow:hidden}
+.bro{display:grid;grid-template-columns:minmax(0,1fr) 104px 84px;grid-template-rows:auto auto;align-items:center;align-content:center;column-gap:10px;row-gap:2px;height:82px;padding:0 16px 0 22px;border-radius:18px;margin-bottom:10px;position:relative;overflow:hidden}
 .bro:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--t)}
-.bro .nm{font-size:23px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
-.bro .l2{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:17px;color:#aab4cc;white-space:nowrap;overflow:hidden}
+.bro .nm{grid-column:1/3;font-size:22px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.bro .l2{grid-column:1;grid-row:2;display:flex;align-items:center;gap:8px;margin-top:0;font-size:17px;color:#aab4cc;white-space:nowrap;overflow:hidden}
 .bro .l2 b{color:#fff;font-weight:800}
 .bro .gr{font-size:13px;padding:3px 7px;border-radius:6px}
-.bro .chg{font-size:31px;font-weight:900;color:var(--t);letter-spacing:-.02em}
-.bro .chg small{font-size:17px;margin-right:2px}
+.bro .sp{grid-column:2;grid-row:2;height:34px}.bro .sp svg{display:block}
+.bro .chg{grid-column:3;grid-row:1/3;text-align:right;font-size:28px;font-weight:900;color:var(--t);letter-spacing:-.02em}
+.bro .chg small{font-size:15px;margin-right:2px}
 .swipe{position:absolute;right:72px;bottom:118px;z-index:1;font-size:24px;font-weight:900;letter-spacing:.1em;color:#0a1028;background:#ffcb05;padding:14px 26px;border-radius:999px;box-shadow:0 8px 30px rgba(255,203,5,.35)}
 """
 
@@ -250,10 +251,10 @@ def build(d):
             def bcol(rows, tone, label, sym):
                 t = TONE[tone]
                 rr = "".join(
-                    f'<div class="bro glass" style="--t:{t}"><div style="min-width:0"><div class="nm">{E(r["name"])}</div>'
+                    f'<div class="bro glass" style="--t:{t}"><div class="nm">{E(r["name"])}</div>'
                     f'<div class="l2">{grade(r.get("grade"))}<b>{money(r["price"])}</b>'
-                    f'{("<span>· " + str(r["sales"]) + " sold</span>") if r.get("sales") is not None else ""}</div></div>'
-                    f'<div class="chg">{pct(r["change"])}</div></div>' for r in rows)
+                    f'{("<span>· " + str(r["sales"]) + " sold</span>") if r.get("sales") is not None else ""}</div>'
+                    f'<div class="sp">{spark(r.get("spark"), t, 104, 34)}</div><div class="chg">{pct(r["change"])}</div></div>' for r in rows)
                 return f'<div><h3 style="color:{t}"><i style="background:{t}22">{sym}</i>{label}</h3>{rr}</div>'
             body = title(s, "#ffe680", "#ffb800") + f'<div class="bd z">{bcol(s["up"], "up", "Rising", "▲")}{bcol(s["down"], "down", "Falling", "▼")}</div>'
             glow = "rgba(52,224,138,.14)"
@@ -283,8 +284,26 @@ def build(d):
     return pages
 
 
+def prep(d):
+    """Board slides: add the line legend to the subtitle and list rows missing a 30/90-day price line."""
+    missing = {}
+    for k, sl in enumerate(d.get("slides", []), start=2):
+        if sl.get("kind") != "board":
+            continue
+        rows = sl.get("up", []) + sl.get("down", [])
+        miss = [r["name"] for r in rows if len([v for v in (r.get("spark") or []) if v]) < 2]
+        if miss:
+            missing[k] = miss
+        n = max((len(r.get("spark") or []) for r in rows), default=0)
+        legend = "line = 90 days" if n > 45 else "line = 30 days"
+        if "line =" not in sl.get("subtitle", ""):
+            sl["subtitle"] = (sl.get("subtitle", "") + " · " + legend).strip(" ·")
+    return missing
+
+
 def main():
     d = json.loads(pathlib.Path(sys.argv[1]).read_text())
+    missing = prep(d)
     out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     stem = d.get("stem", "slide")
     with sync_playwright() as p:
@@ -298,7 +317,8 @@ def main():
               return [...document.querySelectorAll('.glass')].some(e => e.getBoundingClientRect().bottom > lim - 14); }""")
             f = out / f"{stem}-{i:02d}.png"
             pg.screenshot(path=str(f), clip={"x": 0, "y": 0, "width": W, "height": H})
-            print(f, "OVERFLOW" if over else "ok")
+            status = "OVERFLOW" if over else ("NOSPARK " + ", ".join(missing[i]) if i in missing else "ok")
+            print(f, status)
         b.close()
 
 
