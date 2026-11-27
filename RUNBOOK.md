@@ -14,11 +14,12 @@ Editions: **Daily Pulse**, **Weekly Pulse**, **Monthly Pulse**.
 ## The 4 images
 1. **Cover + news** (`news`, max 3 items): `when`, `source`, `headline` (≤45 chars), `impact` (≤60 chars), `tone` up/down/warn/neutral.
    If there is no real news, use 1–2 items summarising the biggest market moves instead.
-2. **Card movers** (`kind: "movers"`): top 3 rising and top 3 falling cards.
-   Filters: £10+, 3+ sales in 7d (daily); 5+ sales in 7d (weekly); 10+ sales in 30d (monthly). Each row: name, grade
-   (Raw NM / PSA 10 / ACE 10 / CGC…), detail (set + number), price, change %, sales, spark = 30-day daily prices
-   from get_price_history (90-day for monthly).
-3. **Sealed movers** (`kind: "split"`): 2 rising, 2 falling sealed products with 3+ sales.
+2. **Card movers** (`kind: "board"`): **8 rising and 8 falling** single cards, raw AND graded mixed (include both
+   wherever the data allows). Filters: £10+, 3+ sales in 7d (daily); 5+ sales in 7d (weekly); 10+ sales in 30d (monthly).
+   Use run_market_screen (productType cards, price {min:10}, volume7d/volume30d min, sortBy trend7d/trend30d, desc and asc).
+   Each row: name (≤22 chars), grade ("Raw NM", "PSA 10", "ACE 10", "CGC 9.5"...), price, change, sales. No sparklines.
+3. **Sealed movers** (`kind: "board"`): **8 rising and 8 falling** sealed products, £5+ with the same sales minimums.
+   Each row: name (≤26 chars), price, change, sales (no grade).
 4. **Market read** (`kind: "watch"`): 4 items, tags from DON'T CHASE / WATCH / BUY-WATCH / HOLD / CAREFUL / SELL-WATCH,
    one-line `why` (≤55 chars). Ground each in the data or news above.
 

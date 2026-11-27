@@ -111,6 +111,18 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .mv .chg{font-size:40px}
 .mv .pr{font-size:20px;margin-top:8px}
 .biglogo{position:absolute;left:50%;bottom:190px;width:290px;height:290px;margin-left:-145px;z-index:1;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.92),0 0 0 14px rgba(255,203,5,.22),0 24px 70px rgba(0,0,0,.55),0 0 120px rgba(255,203,5,.18)}.biglogo img{width:100%;height:100%;display:block;border-radius:50%}
+.bd{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.bd>div{min-width:0}
+.bd h3{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+.bd h3 i{font-style:normal;font-size:16px;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center}
+.bro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;height:82px;padding:0 16px 0 22px;border-radius:18px;margin-bottom:10px;position:relative;overflow:hidden}
+.bro:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--t)}
+.bro .nm{font-size:23px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.bro .l2{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:17px;color:#aab4cc;white-space:nowrap;overflow:hidden}
+.bro .l2 b{color:#fff;font-weight:800}
+.bro .gr{font-size:13px;padding:3px 7px;border-radius:6px}
+.bro .chg{font-size:31px;font-weight:900;color:var(--t);letter-spacing:-.02em}
+.bro .chg small{font-size:17px;margin-right:2px}
 .swipe{position:absolute;right:72px;bottom:118px;z-index:1;font-size:24px;font-weight:900;letter-spacing:.1em;color:#0a1028;background:#ffcb05;padding:14px 26px;border-radius:999px;box-shadow:0 8px 30px rgba(255,203,5,.35)}
 """
 
@@ -233,6 +245,17 @@ def build(d):
                     f'{spark(r.get("spark"), t, 150, 54)}<div class="rt"><div class="chg">{pct(r["change"])}</div><div class="pr">{money(r["price"])}{sales(r)}</div></div></div>' for r in rows)
                 return f'<h3 style="color:{t}"><i style="background:{t}22">{sym}</i>{label}</h3><div class="rows">{rr}</div>'
             body = title(s, "#ffe680", "#ffb800") + f'<div class="mv z">{half(s["up"], "up", "Rising", "▲")}{half(s["down"], "down", "Falling", "▼")}</div>'
+            glow = "rgba(52,224,138,.14)"
+        elif s["kind"] == "board":
+            def bcol(rows, tone, label, sym):
+                t = TONE[tone]
+                rr = "".join(
+                    f'<div class="bro glass" style="--t:{t}"><div style="min-width:0"><div class="nm">{E(r["name"])}</div>'
+                    f'<div class="l2">{grade(r.get("grade"))}<b>{money(r["price"])}</b>'
+                    f'{("<span>· " + str(r["sales"]) + " sold</span>") if r.get("sales") is not None else ""}</div></div>'
+                    f'<div class="chg">{pct(r["change"])}</div></div>' for r in rows)
+                return f'<div><h3 style="color:{t}"><i style="background:{t}22">{sym}</i>{label}</h3>{rr}</div>'
+            body = title(s, "#ffe680", "#ffb800") + f'<div class="bd z">{bcol(s["up"], "up", "Rising", "▲")}{bcol(s["down"], "down", "Falling", "▼")}</div>'
             glow = "rgba(52,224,138,.14)"
         elif s["kind"] == "split":
             def col(rows, tone, label, sym):

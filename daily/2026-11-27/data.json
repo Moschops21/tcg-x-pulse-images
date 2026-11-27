@@ -29,284 +29,230 @@
  ],
  "slides": [
   {
-   "kind": "movers",
+   "kind": "board",
    "title": "Card",
    "accent": "movers",
-   "subtitle": "£10+ · 3+ sales · 7-day change · line = 30 days",
+   "subtitle": "Raw & graded · £10+ · 3+ sales · 7-day change",
    "up": [
     {
      "name": "Groudon Cracked Ice",
      "grade": "Raw NM",
-     "detail": "Cosmic Eclipse 113/236",
      "price": 16.75,
      "change": 142.75,
-     "sales": 5,
-     "spark": [
-      6,
-      6,
-      6,
-      5.94,
-      6,
-      5.94,
-      6,
-      6,
-      6,
-      5.88,
-      5.88,
-      6.12,
-      6.12,
-      6.18,
-      6.18,
-      6.18,
-      6.18,
-      6.25,
-      6.12,
-      6.31,
-      6.77,
-      6.9,
-      6.9,
-      6.9,
-      6.9,
-      6.97,
-      7.11,
-      6.57,
-      16.42,
-      16.75,
-      16.75
-     ]
+     "sales": 5
     },
     {
      "name": "Mega Charizard X ex",
      "grade": "PSA 9",
-     "detail": "Phantasmal Flames 130/094",
      "price": 340.06,
      "change": 80.41,
-     "sales": 24,
-     "spark": [
-      213.55,
-      210.32,
-      210.32,
-      210.32,
-      210.32,
-      210.32,
-      210.32,
-      210.32,
-      190.21,
-      190.21,
-      190.21,
-      192.44,
-      192.44,
-      192.44,
-      192.44,
-      192.44,
-      192.44,
-      192.44,
-      189.9,
-      189.9,
-      191.63,
-      191.06,
-      188.49,
-      188.49,
-      188.49,
-      184.21,
-      184.21,
-      184.21,
-      184.21,
-      340.06,
-      340.06
-     ]
+     "sales": 24
+    },
+    {
+     "name": "Sylveon ex SIR",
+     "grade": "ACE 8",
+     "price": 32.73,
+     "change": 63.65,
+     "sales": 3
+    },
+    {
+     "name": "Dragonair Base Unl.",
+     "grade": "PSA 9",
+     "price": 96.66,
+     "change": 61.13,
+     "sales": 3
     },
     {
      "name": "Mega Charizard Y ex",
      "grade": "PSA 8",
-     "detail": "Ascended Heroes 294/217",
      "price": 209.7,
      "change": 44.12,
-     "sales": 4,
-     "spark": [
-      163.13,
-      171.13,
-      171.13,
-      171.13,
-      161.32,
-      161.32,
-      154.89,
-      152.6,
-      152.6,
-      152.6,
-      152.6,
-      157.46,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      145.5,
-      158.5,
-      209.7,
-      209.7
-     ]
+     "sales": 4
+    },
+    {
+     "name": "Mega Dragonite ex",
+     "grade": "PSA 9",
+     "price": 193.13,
+     "change": 41.0,
+     "sales": 3
+    },
+    {
+     "name": "Pikachu ex SAR (CN)",
+     "grade": "Raw NM",
+     "price": 17.11,
+     "change": 33.67,
+     "sales": 5
+    },
+    {
+     "name": "Mega Greninja ex",
+     "grade": "PSA 10",
+     "price": 610.59,
+     "change": 30.8,
+     "sales": 5
     }
    ],
    "down": [
     {
      "name": "Ditto 30th Anniv.",
      "grade": "Raw NM",
-     "detail": "ME Promos MEP106",
      "price": 15.41,
      "change": -33.92,
-     "sales": 49,
-     "spark": [
-      24.69,
-      25.91,
-      27.8,
-      27.35,
-      27.98,
-      27.62,
-      25.35,
-      25.8,
-      27.08,
-      29.41,
-      29.24,
-      33.32,
-      33.53,
-      33.31,
-      31.81,
-      23.32,
-      20.84,
-      21.48,
-      20.61,
-      20.47,
-      18.78,
-      15.87,
-      15.87
-     ]
+     "sales": 49
+    },
+    {
+     "name": "Zekrom CHR (JP)",
+     "grade": "ACE 10",
+     "price": 21.6,
+     "change": -33.6,
+     "sales": 3
     },
     {
      "name": "Ethan's Typhlosion IR",
      "grade": "Raw NM",
-     "detail": "Destined Rivals 190/182",
      "price": 14.62,
      "change": -31.3,
-     "sales": 12,
-     "spark": [
-      17.82,
-      16.41,
-      17.33,
-      16.58,
-      17.03,
-      15.18,
-      15.18,
-      14.66,
-      17.75,
-      17.02,
-      17.82,
-      16.3,
-      15.82,
-      14.72,
-      14.72,
-      15.88,
-      15.83,
-      15.83,
-      16.94,
-      19.31,
-      18.99,
-      20.92,
-      20.92,
-      21.28,
-      20.95,
-      14.63,
-      13.8,
-      14.08,
-      15.13,
-      14.62,
-      14.62
-     ]
+     "sales": 12
     },
     {
-     "name": "Lugia",
+     "name": "Pikachu ex MEP109",
+     "grade": "Raw NM",
+     "price": 36.4,
+     "change": -25.96,
+     "sales": 7
+    },
+    {
+     "name": "Nidorina 30th PC",
+     "grade": "Raw NM",
+     "price": 23.39,
+     "change": -25.01,
+     "sales": 28
+    },
+    {
+     "name": "Pikachu ex MEP107",
+     "grade": "Raw NM",
+     "price": 45.07,
+     "change": -24.98,
+     "sales": 5
+    },
+    {
+     "name": "Frogadier (JP)",
      "grade": "ACE 10",
-     "detail": "30th Celebration JP 142/103",
-     "price": 122.09,
-     "change": -19.59,
-     "sales": 3,
-     "spark": [
-      188.1,
-      228.2,
-      228.2,
-      186.7,
-      154.71,
-      162.17,
-      162.17,
-      162.17,
-      162.17,
-      167.58,
-      167.58,
-      163.69,
-      163.69,
-      163.69,
-      163.69,
-      163.69,
-      163.69,
-      163.69,
-      163.69,
-      158.63,
-      158.63,
-      158.63,
-      151.83,
-      151.83,
-      151.83,
-      151.83,
-      129,
-      122.09,
-      122.09,
-      122.09,
-      122.09
-     ]
+     "price": 19.03,
+     "change": -23.85,
+     "sales": 3
+    },
+    {
+     "name": "Mega Gengar ex MAR",
+     "grade": "Raw NM",
+     "price": 26.28,
+     "change": -23.4,
+     "sales": 20
     }
    ]
   },
   {
-   "kind": "split",
+   "kind": "board",
    "title": "Sealed",
    "accent": "movers",
-   "subtitle": "3+ sales · 7-day change",
+   "subtitle": "£5+ · 3+ sales · 7-day change",
    "up": [
     {
-     "name": "Crown Zenith booster pack",
+     "name": "S&S Family Card Game",
+     "price": 19.52,
+     "change": 125.4,
+     "sales": 3
+    },
+    {
+     "name": "30th Cel. Greninja ex Box",
+     "price": 51.38,
+     "change": 40.69,
+     "sales": 66
+    },
+    {
+     "name": "Crown Zenith pack",
      "price": 27.96,
      "change": 27.32,
      "sales": 4
     },
     {
-     "name": "Phantasmal Flames booster pack",
+     "name": "Snorlax SVP051 promo",
+     "price": 29.93,
+     "change": 26.71,
+     "sales": 9
+    },
+    {
+     "name": "Phantasmal Flames pack",
      "price": 10.12,
      "change": 23.57,
      "sales": 5
+    },
+    {
+     "name": "Darkness Ablaze pack",
+     "price": 9.19,
+     "change": 22.86,
+     "sales": 3
+    },
+    {
+     "name": "Shining Ho-Oh SM70 promo",
+     "price": 55.55,
+     "change": 20.92,
+     "sales": 3
+    },
+    {
+     "name": "Zarude 2-pack blister",
+     "price": 13.61,
+     "change": 19.18,
+     "sales": 6
     }
    ],
    "down": [
     {
-     "name": "Pikachu ex 30th Anniv. promo",
+     "name": "Pikachu ex MEP109 promo",
      "price": 38.98,
      "change": -51.63,
      "sales": 25
     },
     {
-     "name": "Evolving Powers Premium Coll.",
+     "name": "Mewtwo V SWSH229 promo",
+     "price": 7.34,
+     "change": -35.44,
+     "sales": 6
+    },
+    {
+     "name": "11th Movie Comm. Set",
+     "price": 25.1,
+     "change": -29.61,
+     "sales": 4
+    },
+    {
+     "name": "Evolving Powers Prem. Coll.",
      "price": 103.26,
      "change": -29.53,
      "sales": 7
+    },
+    {
+     "name": "Nidorina 30th PC promo",
+     "price": 24.78,
+     "change": -24.57,
+     "sales": 55
+    },
+    {
+     "name": "Mimikyu SVP075 promo",
+     "price": 12.24,
+     "change": -20.93,
+     "sales": 5
+    },
+    {
+     "name": "25th Anniv. JP promo pack",
+     "price": 41.81,
+     "change": -19.61,
+     "sales": 3
+    },
+    {
+     "name": "Gem Pack Vol 3 box",
+     "price": 44.38,
+     "change": -18.66,
+     "sales": 5
     }
    ]
   },
