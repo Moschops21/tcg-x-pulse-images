@@ -41,10 +41,10 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .z{position:relative;z-index:1}
 .hd{display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:18px}
-.logo{width:62px;height:62px;border-radius:18px;background:linear-gradient(135deg,#ffe066,#ffb800);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(255,203,5,.35)}
+.logo{width:96px;height:96px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.9),0 10px 34px rgba(0,0,0,.45),0 0 40px rgba(255,203,5,.18)}.logo img{width:100%;height:100%;display:block;border-radius:50%}
 .bt{line-height:1.05}
-.bt b{display:block;font-size:24px;letter-spacing:.16em;font-weight:900;text-transform:uppercase}
-.bt span{display:block;font-size:20px;letter-spacing:.2em;color:#ffcb05;font-weight:700;text-transform:uppercase;margin-top:6px}
+.bt b{display:block;font-size:36px;letter-spacing:.14em;font-weight:900;text-transform:uppercase}
+.bt span{display:block;font-size:18px;letter-spacing:.18em;color:#ffcb05;font-weight:700;text-transform:uppercase;margin-top:6px}
 .pill{font-size:22px;font-weight:700;color:#c9d2e6;padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
 .title{font-size:92px;font-weight:900;line-height:1;letter-spacing:-.035em;margin-top:52px}
 .title em{font-style:normal;background:linear-gradient(90deg,var(--c1),var(--c2));-webkit-background-clip:text;color:transparent}
@@ -99,7 +99,7 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .cvi p{font-size:31px;font-weight:700;line-height:1.25}
 .cv2 .ed{font-size:118px;font-weight:900;letter-spacing:-.045em;line-height:1;margin-top:40px}
 .cv2 .ed em{font-style:normal;background:linear-gradient(90deg,#fff1a6,#ffcb05 45%,#ff9f1a);-webkit-background-clip:text;color:transparent}
-.cv2 .ekg{top:120px;height:200px;opacity:.6}
+.cv2 .ekg{top:160px;height:165px;opacity:.6}
 .cv2 .news{margin-top:34px}
 .cv2 .ni{padding:22px 26px}
 .mv h3{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin:30px 0 14px}
@@ -110,11 +110,14 @@ body{width:1080px;height:1350px;background:#060a18;color:#f5f7fb;font-family:'In
 .mv .meta{margin-top:8px}
 .mv .chg{font-size:40px}
 .mv .pr{font-size:20px;margin-top:8px}
+.biglogo{position:absolute;left:50%;bottom:190px;width:290px;height:290px;margin-left:-145px;z-index:1;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(255,255,255,.92),0 0 0 14px rgba(255,203,5,.22),0 24px 70px rgba(0,0,0,.55),0 0 120px rgba(255,203,5,.18)}.biglogo img{width:100%;height:100%;display:block;border-radius:50%}
 .swipe{position:absolute;right:72px;bottom:118px;z-index:1;font-size:24px;font-weight:900;letter-spacing:.1em;color:#0a1028;background:#ffcb05;padding:14px 26px;border-radius:999px;box-shadow:0 8px 30px rgba(255,203,5,.35)}
 """
 
-LOGO = ('<svg width="40" height="40" viewBox="0 0 40 40"><polyline points="2,22 11,22 15,12 21,31 26,6 30,22 38,22" '
-        'fill="none" stroke="#0a1028" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+import base64
+_LOGO_PATH = pathlib.Path(__file__).with_name("logo.png")
+LOGO = (f'<img src="data:image/png;base64,{base64.b64encode(_LOGO_PATH.read_bytes()).decode()}" alt="PBSTUK">'
+        if _LOGO_PATH.exists() else '')
 ICONS = {
     "up": '<path d="M8 22 L18 10 L28 22" />',
     "down": '<path d="M8 12 L18 24 L28 12" />',
@@ -167,15 +170,23 @@ def sales(r):
     return f' <span>· {r["sales"]} sold</span>' if r.get("sales") is not None else ""
 
 
+HANDLE = "@PBSTUKTrends"
+
+
+def footer_text(d):
+    f = d.get("footer", "Data: PulseTCG · Not financial advice").replace(" · GBP", "")
+    return f if HANDLE in f else f"{HANDLE} · {f}"
+
+
 def head(d):
-    return (f'<div class="hd z"><div class="brand"><div class="logo">{LOGO}</div><div class="bt"><b>UK Pokémon TCG</b>'
-            f'<span>Market {E(d["edition"].split()[-1])}</span></div></div><div class="pill">{E(d["date"])}</div></div>')
+    return (f'<div class="hd z"><div class="brand"><div class="logo">{LOGO}</div><div class="bt"><b>PBSTUK</b>'
+            f'<span>UK Pokémon TCG · Market {E(d["edition"].split()[-1])}</span></div></div><div class="pill">{E(d["date"])}</div></div>')
 
 
 def frame(inner, d, n, total, glow, cls=""):
     dots = "".join(f'<i class="{"on" if i == n else ""}"></i>' for i in range(1, total + 1))
     return (f'<div class="s {cls}" style="--glow:{glow}">{head(d)}{inner}'
-            f'<div class="ft"><div>{E(d["footer"])}</div><div class="dots">{dots}</div></div></div>')
+            f'<div class="ft"><div>{E(footer_text(d))}</div><div class="dots">{dots}</div></div></div>')
 
 
 def title(s, c1, c2):
@@ -199,7 +210,7 @@ def build(d):
             for it in d["news"])
         pages = [frame(f'{ekg}<div class="z"><div class="ed">{E(first)} <em>{E(rest[0] if rest else "")}</em></div>'
                        f'<div class="sub">{E(d.get("lead_sub", "What moved the UK market, and why"))}</div></div>'
-                       f'<div class="news z">{items}</div><div class="swipe">SWIPE →</div>', d, 1, total, "rgba(124,196,255,.16)", "cv2")]
+                       f'<div class="news z">{items}</div>{("<div class=\"biglogo\">" + LOGO + "</div>") if LOGO else ""}<div class="swipe">SWIPE →</div>', d, 1, total, "rgba(124,196,255,.16)", "cv2")]
     else:
       pages = [frame(f'{ekg}<div class="z"><div class="ed1">{E(first)}</div><div class="ed2">{E(rest[0] if rest else "")}</div></div>'
                    f'<div class="cvl z">{cov}</div><div class="swipe">SWIPE →</div>', d, 1, total, "rgba(124,196,255,.16)", "cv")]

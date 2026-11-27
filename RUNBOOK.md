@@ -9,7 +9,7 @@ Editions: **Daily Pulse**, **Weekly Pulse**, **Monthly Pulse**.
   UK retail restocks/discounts, Pokémon Center UK, set releases/reprints, UK shows). Skip US-only promos.
   Check X and websites. Use WebSearch mode "extended" if standard results look thin.
 - Keep each image light: one idea per image, short lines. If render.py prints OVERFLOW, cut text.
-- Not financial advice wording stays in the footer.
+- Branding: logo.png (the PBSTUK logo) is drawn in every header and large on the cover; the footer always starts with @PBSTUKTrends (render.py adds it). Not financial advice wording stays in the footer.
 
 ## The 4 images
 1. **Cover + news** (`news`, max 3 items): `when`, `source`, `headline` (≤45 chars), `impact` (≤60 chars), `tone` up/down/warn/neutral.
