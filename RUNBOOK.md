@@ -35,10 +35,36 @@ python3 render.py data.json OUT/      # needs playwright + /usr/bin/google-chrom
 ```
 Every page must print `ok`. Look at all 4 PNGs before posting.
 
+## News check (UK focus, everything that can move prices)
+UK news plus global news that moves UK prices; skip US-only promos, deals and events. Run separate WebSearch
+queries per area (mode "extended" when thin or breaking) and WebFetch key pages to confirm dates:
+1. Grading: PSA, CGC, Beckett, ACE (UK), TAG. Watch for cards or rarities no longer accepted, policy or price
+   changes, and pauses. (E.g. on 25 Nov 2026 PSA stopped grading English gold Mega Hyper Rares and PSA slabs rose 20–80%.)
+2. Print/quality issues: defects, misprints, recalls, counterfeit warnings.
+3. UK supply: Pokémon Center UK drops/delays/restocks; Smyths, Argos, GAME, Tesco, Asda, WHSmith, Zatu,
+   Magic Madhouse, Chaos Cards, Amazon UK; reprints; HotUKDeals.
+4. Releases and reveals: English and Japanese sets, release dates, pre-releases, UK promos.
+5. Demand: UK regionals, EUIC London, Worlds, influencers, tie-ins, record auctions.
+6. Market plumbing: eBay UK, Cardmarket, Vinted fees/policy, Royal Mail, UK import VAT, GBP vs USD/JPY.
+7. X and forums: use a claim only if an official or reputable source confirms it.
+8. Explain movers: for every big mover, search its name AND its rarity/grader/set.
+Never quote articles, never invent news.
+
+## Captions (always include £ prices)
+X (under 270 characters): "UK Pokémon TCG <Edition> · <date>", a blank line, the top story with a % and a £ price
+(e.g. "Mega Charizard X ex PSA 9 +80% to £340"), a blank line, one sealed or faller line with % and £,
+a blank line, "Not financial advice. Data: PulseTCG.", then #PokemonTCG #PokemonUK #TCGMarket.
+Instagram (if connected): the same lines plus 1–2 more movers with £ prices and 5–8 hashtags.
+Alt text for each image lists the items with % and £.
+
+## Posting time
+Posts go out at **09:00 UK time**. Call Buffer get_account for the current time and the UTC offset, then create_post
+with mode customScheduled and dueAt <today>T09:00:00<offset>. If 09:00 has already passed, use mode shareNow.
+After creating, get_post must show status scheduled, sending or sent, not error.
+
 ## Publish
 1. Copy PNGs + data.json to `<daily|weekly|monthly>/YYYY-MM-DD/`, commit, `git -c push.negotiate=true push`.
 2. Wait until each `https://raw.githubusercontent.com/Moschops21/tcg-x-pulse-images/main/<path>` returns 200.
 3. Buffer (organisation "My Organization" 6a2078062febd8f0a195d8f1), X channel PBSTUKTrends `6b0969628541f09ecbc04eaa`:
-   create_post with all 4 image URLs in order, mode shareNow. Caption ≤ 280 chars: hook from the top news/move,
-   2–3 key numbers, hashtags #PokemonTCG #PokemonUK #TCGMarket.
+   create_post, schedulingType automatic, all 4 image URLs in order with alt text, timed as in "Posting time", caption as in "Captions".
 4. If an Instagram channel is connected in Buffer, post the same 4 images there too (longer caption allowed).
