@@ -64,7 +64,8 @@ After creating, get_post must show status scheduled, sending or sent, not error.
 
 ## Publish
 1. Copy PNGs + data.json to `<daily|weekly|monthly>/YYYY-MM-DD/`, commit, `git -c push.negotiate=true push`.
-2. Wait until each `https://raw.githubusercontent.com/Moschops21/tcg-x-pulse-images/main/<path>` returns 200.
+2. Prefer commit-pinned image URLs (`https://raw.githubusercontent.com/Moschops21/tcg-x-pulse-images/<commit-sha>/<path>`, sha from `git rev-parse HEAD` after pushing). The `main` URL can serve a cached old copy for ~5 minutes when a file is overwritten.
+   Wait until each `https://raw.githubusercontent.com/Moschops21/tcg-x-pulse-images/main/<path>` returns 200.
 3. Buffer (organisation "My Organization" 6a2078062febd8f0a195d8f1), X channel PBSTUKTrends `6b0969628541f09ecbc04eaa`:
    create_post, schedulingType automatic, all 4 image URLs in order with alt text, timed as in "Posting time", caption as in "Captions".
 4. If an Instagram channel is connected in Buffer, post the same 4 images there too (longer caption allowed).
