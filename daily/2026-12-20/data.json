@@ -1,0 +1,846 @@
+{
+ "edition": "Daily Pulse",
+ "stem": "uk-pokemon-daily-2026-12-20",
+ "date": "Sun 20 Dec 2026",
+ "footer": "Data: PulseTCG · Not financial advice",
+ "lead_sub": "The news moving the UK market",
+ "news": [
+  {
+   "when": "15 Dec",
+   "source": "icv2.com",
+   "headline": "Beckett joins PSA, CGC: no gold Mega grading",
+   "impact": "Gold Megas cool: MCX ex PSA 9 −25% to £251.",
+   "tone": "down"
+  },
+  {
+   "when": "14 Dec",
+   "source": "wargamer.com",
+   "headline": "Flowing Fists PC ETBs sell out in 3 hours",
+   "impact": "UK resale halves: PC ETB £161 → £89 (−45%).",
+   "tone": "down"
+  },
+  {
+   "when": "This week",
+   "source": "PulseTCG data",
+   "headline": "Vintage and Celebrations sealed climb",
+   "impact": "Base Set pack +33% to £612; Celebrations ETB +27%.",
+   "tone": "up"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "board",
+   "title": "Raw",
+   "accent": "cards",
+   "subtitle": "English · £10+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Mega Kangaskhan ex UR",
+     "price": 10.61,
+     "change": 43.38,
+     "sales": 11,
+     "spark": [
+      7.4,
+      7.89,
+      9.71,
+      9.62,
+      9.75,
+      10.61,
+      10.61,
+      10.61
+     ]
+    },
+    {
+     "name": "Mewtwo Base Unl.",
+     "price": 52.74,
+     "change": 29.11,
+     "sales": 7,
+     "spark": [
+      40.85,
+      40.57,
+      52.05,
+      52.22,
+      52.22,
+      52.23,
+      52.74,
+      52.74
+     ]
+    },
+    {
+     "name": "Infernape IR",
+     "price": 10.17,
+     "change": 24.94,
+     "sales": 6,
+     "spark": [
+      8.14,
+      9.12,
+      9.12,
+      10.25,
+      10.25,
+      10.17,
+      10.17,
+      10.17
+     ]
+    },
+    {
+     "name": "Wally's Compassion SIR",
+     "price": 19.65,
+     "change": 24.05,
+     "sales": 5,
+     "spark": [
+      15.84,
+      15.84,
+      17.53,
+      17.53,
+      18.17,
+      18.17,
+      19.65,
+      19.65
+     ]
+    },
+    {
+     "name": "N's Reshiram IR",
+     "price": 14.56,
+     "change": 22.25,
+     "sales": 21,
+     "spark": [
+      11.91,
+      10.64,
+      12.75,
+      11.12,
+      11.6,
+      13.4,
+      14.56,
+      14.56
+     ]
+    },
+    {
+     "name": "M Rayquaza EX Celebrations",
+     "price": 31.9,
+     "change": 21.25,
+     "sales": 6,
+     "spark": [
+      26.31,
+      29.63,
+      30.5,
+      30.5,
+      30.5,
+      31.9,
+      31.9,
+      31.9
+     ]
+    },
+    {
+     "name": "Mega Golurk ex SIR",
+     "price": 21.22,
+     "change": 20.02,
+     "sales": 30,
+     "spark": [
+      17.68,
+      19.06,
+      19.87,
+      21.37,
+      21.99,
+      20.02,
+      21.22,
+      21.22
+     ]
+    },
+    {
+     "name": "N's Zoroark ex Hyper Rare",
+     "price": 15.27,
+     "change": 19.02,
+     "sales": 4,
+     "spark": [
+      12.83,
+      15.26,
+      15.26,
+      15.79,
+      15.79,
+      15.27,
+      15.27,
+      15.27
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Cinccino ex SIR",
+     "price": 28.77,
+     "change": -24.69,
+     "sales": 8,
+     "spark": [
+      38.2,
+      38,
+      37.4,
+      35.43,
+      32.94,
+      28.77,
+      28.77,
+      28.77
+     ]
+    },
+    {
+     "name": "Dragonite VSTAR Rainbow",
+     "price": 27.22,
+     "change": -22.23,
+     "sales": 4,
+     "spark": [
+      35,
+      35,
+      27.77,
+      27.49,
+      26.95,
+      26.95,
+      27.22,
+      27.22
+     ]
+    },
+    {
+     "name": "Squirtle MEP039",
+     "price": 17.12,
+     "change": -21.5,
+     "sales": 4,
+     "spark": [
+      21.81,
+      20.36,
+      20.36,
+      18.42,
+      18.42,
+      18.42,
+      17.12,
+      17.12
+     ]
+    },
+    {
+     "name": "Espeon ex MEP108 30th",
+     "price": 30.24,
+     "change": -20.57,
+     "sales": 12,
+     "spark": [
+      38.07,
+      37.79,
+      36.63,
+      34.31,
+      30.69,
+      31.95,
+      30.24,
+      30.24
+     ]
+    },
+    {
+     "name": "Tyrunt PC promo",
+     "price": 10.0,
+     "change": -18.83,
+     "sales": 4,
+     "spark": [
+      12.32,
+      10.83,
+      10.3,
+      10.3,
+      10,
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "name": "Mega Dragonite ex MHR",
+     "price": 91.0,
+     "change": -18.53,
+     "sales": 6,
+     "spark": [
+      111.7,
+      111.7,
+      105.96,
+      90.93,
+      91,
+      91,
+      91,
+      91
+     ]
+    },
+    {
+     "name": "Greninja ex SIR 30th",
+     "price": 11.42,
+     "change": -17.25,
+     "sales": 91,
+     "spark": [
+      13.8,
+      13.19,
+      12.42,
+      12.16,
+      11.39,
+      12.63,
+      11.42,
+      11.42
+     ]
+    },
+    {
+     "name": "Jamming Tower Hyper Rare",
+     "price": 10.22,
+     "change": -16.84,
+     "sales": 3,
+     "spark": [
+      12.29,
+      11.86,
+      11.86,
+      10.86,
+      10.86,
+      10.22,
+      10.22,
+      10.22
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Graded",
+   "accent": "cards",
+   "subtitle": "English · £20+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Mega Charizard X ex promo",
+     "grade": "PSA 8",
+     "price": 33.07,
+     "change": 44.41,
+     "sales": 3,
+     "spark": [
+      22.9,
+      22.9,
+      22.9,
+      33.07,
+      33.07,
+      33.07,
+      33.07,
+      33.07
+     ]
+    },
+    {
+     "name": "Celebi Amazing Rare",
+     "grade": "ACE 10",
+     "price": 55.54,
+     "change": 26.14,
+     "sales": 4,
+     "spark": [
+      44.03,
+      44.03,
+      44.49,
+      50.82,
+      48.05,
+      55.54,
+      55.54,
+      55.54
+     ]
+    },
+    {
+     "name": "Sylveon ex SIR",
+     "grade": "ACE 10",
+     "price": 63.47,
+     "change": 25.91,
+     "sales": 18,
+     "spark": [
+      50.41,
+      53.05,
+      54.68,
+      58.36,
+      61.44,
+      62.68,
+      63.47,
+      63.47
+     ]
+    },
+    {
+     "name": "Salamence VMAX Rainbow",
+     "grade": "PSA 10",
+     "price": 68.14,
+     "change": 19.4,
+     "sales": 3,
+     "spark": [
+      57.07,
+      68.14,
+      68.14,
+      68.14,
+      68.14,
+      68.14,
+      68.14,
+      68.14
+     ]
+    },
+    {
+     "name": "Mew VMAX Classic Coll.",
+     "grade": "ACE 10",
+     "price": 48.74,
+     "change": 18.7,
+     "sales": 7,
+     "spark": [
+      41.06,
+      38.4,
+      35.93,
+      41.33,
+      44.28,
+      48.74,
+      48.74,
+      48.74
+     ]
+    },
+    {
+     "name": "Espeon ex SVP175",
+     "grade": "ACE 10",
+     "price": 41.34,
+     "change": 18.45,
+     "sales": 5,
+     "spark": [
+      34.9,
+      34.9,
+      34.9,
+      37.03,
+      35.98,
+      41.34,
+      41.34,
+      41.34
+     ]
+    },
+    {
+     "name": "Snorlax SVP051",
+     "grade": "PSA 9",
+     "price": 44.47,
+     "change": 17.83,
+     "sales": 3,
+     "spark": [
+      37.74,
+      37.74,
+      43.51,
+      43.51,
+      43.51,
+      44.47,
+      44.47,
+      44.47
+     ]
+    },
+    {
+     "name": "Jolteon VMAX SWSH184",
+     "grade": "ACE 9",
+     "price": 63.5,
+     "change": 17.44,
+     "sales": 3,
+     "spark": [
+      54.07,
+      56.71,
+      57.8,
+      63.5,
+      63.5,
+      63.5,
+      63.5,
+      63.5
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Growlithe IR",
+     "grade": "ACE 10",
+     "price": 38.28,
+     "change": -31.16,
+     "sales": 7,
+     "spark": [
+      55.61,
+      55.61,
+      55.61,
+      38.22,
+      38.22,
+      38.25,
+      38.28,
+      38.28
+     ]
+    },
+    {
+     "name": "Mega Charizard X ex MHR",
+     "grade": "PSA 9",
+     "price": 250.9,
+     "change": -24.54,
+     "sales": 3,
+     "spark": [
+      332.48,
+      332.48,
+      332.48,
+      295.73,
+      295.73,
+      272.27,
+      250.9,
+      250.9
+     ]
+    },
+    {
+     "name": "Vulpix IR",
+     "grade": "ACE 10",
+     "price": 24.57,
+     "change": -23.22,
+     "sales": 5,
+     "spark": [
+      32,
+      32,
+      29.44,
+      27.68,
+      25.84,
+      24.57,
+      24.57,
+      24.57
+     ]
+    },
+    {
+     "name": "Mewtwo V SWSH229",
+     "grade": "ACE 10",
+     "price": 35.49,
+     "change": -21.52,
+     "sales": 3,
+     "spark": [
+      45.22,
+      45.22,
+      38.84,
+      38.84,
+      38.84,
+      35.49,
+      35.49,
+      35.49
+     ]
+    },
+    {
+     "name": "Lugia Classic Coll.",
+     "grade": "PSA 10",
+     "price": 352.0,
+     "change": -21.13,
+     "sales": 5,
+     "spark": [
+      446.33,
+      438.94,
+      394.9,
+      381.91,
+      365.91,
+      365.91,
+      352,
+      352
+     ]
+    },
+    {
+     "name": "Palkia LV.X Classic Coll.",
+     "grade": "ACE 10",
+     "price": 27.46,
+     "change": -20.43,
+     "sales": 4,
+     "spark": [
+      34.51,
+      34.51,
+      26.14,
+      26.14,
+      23.77,
+      27.46,
+      27.46,
+      27.46
+     ]
+    },
+    {
+     "name": "Mega Charizard X ex promo",
+     "grade": "ACE 10",
+     "price": 44.11,
+     "change": -19.64,
+     "sales": 13,
+     "spark": [
+      54.89,
+      53.45,
+      45.75,
+      45.75,
+      45.96,
+      45.82,
+      44.11,
+      44.11
+     ]
+    },
+    {
+     "name": "Mimikyu SWSH136 25th",
+     "grade": "ACE 10",
+     "price": 85.03,
+     "change": -19.2,
+     "sales": 3,
+     "spark": [
+      105.23,
+      89.26,
+      89.26,
+      101.55,
+      101.55,
+      85.03,
+      85.03,
+      85.03
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Sealed",
+   "accent": "product",
+   "subtitle": "English · £5+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Base Set pack (Unlimited)",
+     "price": 611.62,
+     "change": 33.29,
+     "sales": 5,
+     "spark": [
+      458.85,
+      458.85,
+      474.17,
+      530.67,
+      611.62,
+      611.62,
+      611.62,
+      611.62
+     ]
+    },
+    {
+     "name": "Surging Sparks pack",
+     "price": 9.77,
+     "change": 29.06,
+     "sales": 7,
+     "spark": [
+      7.57,
+      7.57,
+      9.24,
+      8.4,
+      8.4,
+      9.13,
+      9.13,
+      9.77
+     ]
+    },
+    {
+     "name": "Celebrations ETB",
+     "price": 265.9,
+     "change": 26.6,
+     "sales": 8,
+     "spark": [
+      210.03,
+      210.03,
+      235.59,
+      242.13,
+      241.13,
+      241.13,
+      265.9,
+      265.9
+     ]
+    },
+    {
+     "name": "Celebrations Lance's Zard V",
+     "price": 115.5,
+     "change": 19.11,
+     "sales": 6,
+     "spark": [
+      96.97,
+      96.97,
+      107.49,
+      108.15,
+      111.32,
+      111.32,
+      115.5,
+      115.5
+     ]
+    },
+    {
+     "name": "Mega Forces Tin (Darkrai)",
+     "price": 26.62,
+     "change": 17.94,
+     "sales": 13,
+     "spark": [
+      22.57,
+      22.57,
+      25.71,
+      24.42,
+      26.09,
+      29.28,
+      26.62,
+      26.62
+     ]
+    },
+    {
+     "name": "AH Charmander Sticker Coll.",
+     "price": 30.7,
+     "change": 14.13,
+     "sales": 4,
+     "spark": [
+      26.9,
+      26.9,
+      26.9,
+      28.12,
+      29,
+      30.71,
+      30.71,
+      30.7
+     ]
+    },
+    {
+     "name": "Temporal Forces PC ETB",
+     "price": 143.66,
+     "change": 13.8,
+     "sales": 3,
+     "spark": [
+      126.24,
+      131.98,
+      131.98,
+      137.55,
+      137.55,
+      143.66,
+      143.66,
+      143.66
+     ]
+    },
+    {
+     "name": "GO Deck Holder (Dragonite)",
+     "price": 82.3,
+     "change": 13.72,
+     "sales": 4,
+     "spark": [
+      72.37,
+      76.57,
+      74.13,
+      74.13,
+      74.13,
+      82.3,
+      82.3,
+      82.3
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Flowing Fists PC ETB",
+     "price": 88.94,
+     "change": -44.74,
+     "sales": 64,
+     "spark": [
+      160.95,
+      106.14,
+      85.25,
+      86.27,
+      86.65,
+      88.34,
+      88.94,
+      88.94
+     ]
+    },
+    {
+     "name": "Melmetal ex Battle Deck",
+     "price": 9.16,
+     "change": -24.3,
+     "sales": 4,
+     "spark": [
+      12.1,
+      12.1,
+      11.78,
+      11.78,
+      10.67,
+      10.67,
+      9.16,
+      9.16
+     ]
+    },
+    {
+     "name": "Miraidon ex Deluxe Deck",
+     "price": 15.11,
+     "change": -22.23,
+     "sales": 3,
+     "spark": [
+      19.43,
+      17.77,
+      17.77,
+      15.11,
+      15.11,
+      15.11,
+      15.11,
+      15.11
+     ]
+    },
+    {
+     "name": "Paldea Friends Tin Display",
+     "price": 172.99,
+     "change": -21.37,
+     "sales": 6,
+     "spark": [
+      220,
+      175.51,
+      175.51,
+      172.99,
+      172.99,
+      172.99,
+      172.99,
+      172.99
+     ]
+    },
+    {
+     "name": "Vibrant Paldea Tin Display",
+     "price": 14.85,
+     "change": -18.23,
+     "sales": 4,
+     "spark": [
+      18.16,
+      18.16,
+      18.16,
+      18.16,
+      14.62,
+      15.7,
+      14.85,
+      14.85
+     ]
+    },
+    {
+     "name": "30th Cel. Espeon ex Deck",
+     "price": 18.07,
+     "change": -17.71,
+     "sales": 32,
+     "spark": [
+      21.96,
+      21,
+      21.39,
+      22,
+      24.01,
+      19.1,
+      18.07,
+      18.07
+     ]
+    },
+    {
+     "name": "AH Mega Feraligatr ex Box",
+     "price": 35.61,
+     "change": -17.65,
+     "sales": 3,
+     "spark": [
+      43.24,
+      43.24,
+      43.24,
+      41.18,
+      41.18,
+      35.61,
+      35.61,
+      35.61
+     ]
+    },
+    {
+     "name": "Pokémon Day 2027 Collection",
+     "price": 10.57,
+     "change": -16.31,
+     "sales": 15,
+     "spark": [
+      12.63,
+      13.38,
+      14.11,
+      13.36,
+      10.74,
+      10.57,
+      10.57,
+      10.57
+     ]
+    }
+   ]
+  }
+ ]
+}
