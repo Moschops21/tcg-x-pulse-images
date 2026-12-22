@@ -5,3 +5,5 @@
 - Slots are 13:00 and 20:00 UK time, or 09:00 and 13:00 on Sundays. Each slot always has the same video number, so nothing repeats and no record has to be kept.
 - Videos 1-100 are the original set. From 101 on, each number makes a new video.
 - Buffer allows 10 scheduled posts. Keep at most 8 on TikTok, so other automations always have room.
+- Add `--youtube` to `plan` for YouTube Shorts: one a day at 18:00 UK, the same video as that day's first TikTok. Buffer's free plan allows 1 Short per 24 hours.
+- If a press misses the balls, `render` retries by itself with a round, turning frame.

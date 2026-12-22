@@ -41,15 +41,25 @@ def slots():
             while n in USED_EARLY:n+=1
             yield n,datetime(d.year,d.month,d.day,hh,tzinfo=UK)
         d+=timedelta(days=1)
-def plan(taken,count):
+def shorts():   # one YouTube Short a day at 18:00: the same video as that day's first TikTok
+    last=None
+    for n,t in slots():
+        if t.date()!=last:
+            last=t.date();yield n,t.replace(hour=18),t
+def plan(taken,count,yt=False):
     now=datetime.now(timezone.utc)+timedelta(minutes=45);T=set()
     for t in filter(None,taken.split(",")):T.add(datetime.fromisoformat(t.strip().replace("Z","+00:00")).astimezone(timezone.utc).strftime("%Y%m%d%H%M"))
     out=[]
-    for n,t in slots():
+    for n,t,*tt in (shorts() if yt else slots()):
         if t<now or t.astimezone(timezone.utc).strftime("%Y%m%d%H%M") in T:continue
         if len(out)>=count:break
         out.append({"video":n,"title":job(n)[0],"dueAt":t.isoformat(),"caption":caption(n)})
+        if yt:out[-1].update(youtubeTitle=caption(n).replace(TAGS,"")+" #shorts",sameVideoOnTikTokAt=tt[0].isoformat())
     print(json.dumps(out,ensure_ascii=False,indent=1))
+def retry(a,k):
+    a=list(a)
+    if k:a[0]=str(int(a[0])+k*5001);a[2]="0";a[10]=[".09","-.12",".15"][k%3]   # round, turning frame: nothing gets stuck behind the bars
+    return a
 def render(n,outdir):
     # a press can occasionally miss every ball: retry with another starting position
     for k in range(6):
@@ -59,7 +69,7 @@ def render(n,outdir):
 def attempt(n,outdir,k):
     os.makedirs(outdir,exist_ok=True);w="/tmp/ballwork";os.makedirs(w,exist_ok=True);exe=w+"/sim"
     if not os.path.exists(exe):subprocess.run(["gcc","-O3","-march=native","-ffast-math","-w",HERE+"/sim.c","-o",exe,"-lm"],check=True)
-    name,e,a=job(n);a[0]=str(int(a[0])+k*5001);wav=f"{w}/{n}.wav";v=f"{w}/{n}.v.mp4";o=os.path.join(outdir,name+".mp4");a=[wav if x=="WAV" else x for x in a]
+    name,e,a=job(n);a=retry(a,k);wav=f"{w}/{n}.wav";v=f"{w}/{n}.v.mp4";o=os.path.join(outdir,name+".mp4");a=[wav if x=="WAV" else x for x in a]
     env=dict(os.environ,FIN=e[0],BST=e[1],SPK=e[2],VAR=e[3])
     p=subprocess.Popen([exe]+a,stdout=subprocess.PIPE,stderr=subprocess.PIPE,env=env)
     r=subprocess.run("ffmpeg -v error -y -f rawvideo -pix_fmt yuv420p -s 1080x1920 -r 30 -i - -c:v libx264 -preset veryfast -crf 24 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv".split()+[v],stdin=p.stdout)
@@ -69,6 +79,6 @@ def attempt(n,outdir,k):
     ok=60<=d<=95 and balls>800 and os.path.getsize(o)<95e6
     subprocess.run(["ffmpeg","-v","error","-y","-i",o,"-vf",f"fps=10/{d},scale=200:-2,tile=10x1","-frames:v","1",o[:-4]+".check.png"],check=True)
     return {"video":n,"file":o,"check_image":o[:-4]+".check.png","seconds":round(d,1),"balls":balls,"ok":ok,"tries":k+1}
-A=argparse.ArgumentParser();S=A.add_subparsers(dest="c",required=True);p=S.add_parser("plan");p.add_argument("--taken",default="");p.add_argument("--count",type=int,default=2);r=S.add_parser("render");r.add_argument("n",type=int);r.add_argument("out")
+A=argparse.ArgumentParser();S=A.add_subparsers(dest="c",required=True);p=S.add_parser("plan");p.add_argument("--taken",default="");p.add_argument("--count",type=int,default=2);p.add_argument("--youtube",action="store_true");r=S.add_parser("render");r.add_argument("n",type=int);r.add_argument("out")
 if __name__=="__main__":
-    z=A.parse_args();plan(z.taken,z.count) if z.c=="plan" else render(z.n,z.out)
+    z=A.parse_args();plan(z.taken,z.count,z.youtube) if z.c=="plan" else render(z.n,z.out)
