@@ -51,9 +51,15 @@ def plan(taken,count):
         out.append({"video":n,"title":job(n)[0],"dueAt":t.isoformat(),"caption":caption(n)})
     print(json.dumps(out,ensure_ascii=False,indent=1))
 def render(n,outdir):
+    # a press can occasionally miss every ball: retry with another starting position
+    for k in range(6):
+        r=attempt(n,outdir,k)
+        if r["ok"]:break
+    print(json.dumps(r))
+def attempt(n,outdir,k):
     os.makedirs(outdir,exist_ok=True);w="/tmp/ballwork";os.makedirs(w,exist_ok=True);exe=w+"/sim"
     if not os.path.exists(exe):subprocess.run(["gcc","-O3","-march=native","-ffast-math","-w",HERE+"/sim.c","-o",exe,"-lm"],check=True)
-    name,e,a=job(n);wav=f"{w}/{n}.wav";v=f"{w}/{n}.v.mp4";o=os.path.join(outdir,name+".mp4");a=[wav if x=="WAV" else x for x in a]
+    name,e,a=job(n);a[0]=str(int(a[0])+k*5001);wav=f"{w}/{n}.wav";v=f"{w}/{n}.v.mp4";o=os.path.join(outdir,name+".mp4");a=[wav if x=="WAV" else x for x in a]
     env=dict(os.environ,FIN=e[0],BST=e[1],SPK=e[2],VAR=e[3])
     p=subprocess.Popen([exe]+a,stdout=subprocess.PIPE,stderr=subprocess.PIPE,env=env)
     r=subprocess.run("ffmpeg -v error -y -f rawvideo -pix_fmt yuv420p -s 1080x1920 -r 30 -i - -c:v libx264 -preset veryfast -crf 24 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv".split()+[v],stdin=p.stdout)
@@ -62,7 +68,7 @@ def render(n,outdir):
     d=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",o]));balls=int(log.split("N=")[1].split()[0])
     ok=60<=d<=95 and balls>800 and os.path.getsize(o)<95e6
     subprocess.run(["ffmpeg","-v","error","-y","-i",o,"-vf",f"fps=10/{d},scale=200:-2,tile=10x1","-frames:v","1",o[:-4]+".check.png"],check=True)
-    print(json.dumps({"video":n,"file":o,"check_image":o[:-4]+".check.png","seconds":round(d,1),"balls":balls,"ok":ok}))
+    return {"video":n,"file":o,"check_image":o[:-4]+".check.png","seconds":round(d,1),"balls":balls,"ok":ok,"tries":k+1}
 A=argparse.ArgumentParser();S=A.add_subparsers(dest="c",required=True);p=S.add_parser("plan");p.add_argument("--taken",default="");p.add_argument("--count",type=int,default=2);r=S.add_parser("render");r.add_argument("n",type=int);r.add_argument("out")
 if __name__=="__main__":
     z=A.parse_args();plan(z.taken,z.count) if z.c=="plan" else render(z.n,z.out)
