@@ -162,14 +162,23 @@ typedef struct{float x,y,t;int c;}Fl;static Fl fl[8];static int nfl;
 static int fin,bst;static float rel[MAXB];static int grp[MAXB];static float ox_[MAXB],oy_[MAXB];static int dead[MAXB];
 typedef struct{float x,y,vx,vy,t;int c;}Sp;static Sp sk[14000];static int nsk;
 static float tw=1;static int st2=0,wv=0;static V tg_[8];
-int main(int c,char**v){fin=atoi(getenv("FIN"));bst=atoi(getenv("BST"));spk=atoi(getenv("SPK"));var=atof(getenv("VAR"));int i=1;rs=atoi(v[i++])*7919+12345;mech=atoi(v[i++]);csides=atoi(v[i++]);style=atoi(v[i++]);armst=atoi(v[i++]);timbre=atoi(v[i++]);K=atoi(v[i++]);T=atof(v[i++]);Nmax=atoi(v[i++]);phi0=atof(v[i++]);omega=atof(v[i++]);grav=atof(v[i++]);root=atof(v[i++]);scale_id=atoi(v[i++]);bgc=strtol(v[i++],0,16);ringc=strtol(v[i++],0,16);char*wav=v[i++];int still=atoi(v[i++]);while(i<c)pal[npal++]=strtol(v[i++],0,16);
+// challenge modes: 1 guess the number, 2 gold ball with 5 lives, 3 colour battle
+static int mode,lives=5,outpress,K0;static signed char GD[MAXB];static int cnt[8],lead=-1,lastlead;
+typedef struct{int w,h;uint8_t*p;}Spr;static Spr sp_[128];static int nsp;
+static void loadov(const char*f){FILE*h=fopen(f,"rb");if(!h){fprintf(stderr,"no overlay\n");exit(3);}fread(&nsp,4,1,h);for(int i=0;i<nsp;i++){fread(&sp_[i].w,4,1,h);fread(&sp_[i].h,4,1,h);sp_[i].p=malloc(sp_[i].w*sp_[i].h*4);fread(sp_[i].p,4,sp_[i].w*sp_[i].h,h);}fclose(h);}
+static void blit(int i,float cx,float cy,float al){if(i>=nsp||al<=0)return;Spr*q=&sp_[i];int x0=cx-q->w/2.f,y0=cy-q->h/2.f;for(int y=0;y<q->h;y++)for(int x=0;x<q->w;x++){int X_=x0+x,Y_=y0+y;if(X_<0||Y_<0||X_>=W||Y_>=H)continue;uint8_t*p=q->p+(y*q->w+x)*4;if(p[3])px(X_,Y_,p[0],p[1],p[2],(int)((p[3]+1)*fminf(al,1)));}}
+static void num(int base,int n,float cx,float cy,float al,int left){char b[16],o[24];sprintf(b,"%d",n);int L=strlen(b),k=0;for(int i=0;i<L;i++){if(i&&(L-i)%3==0)o[k++]=10;o[k++]=b[i]-'0';}float w=0;for(int i=0;i<k;i++)w+=(sp_[base+o[i]].w-sp_[base+o[i]].h*.13f);float x=left?cx:cx-w/2;for(int i=0;i<k;i++){float q=(sp_[base+o[i]].w-sp_[base+o[i]].h*.13f);blit(base+o[i],x+q/2,cy,al);x+=q;}}
+static void disc(float x,float y,float r,int col,float al,int hollow){for(int yy=y-r-1;yy<=y+r+1;yy++)for(int xx=x-r-1;xx<=x+r+1;xx++)if(xx>=0&&yy>=0&&xx<W&&yy<H){float dx=xx+.5f-x,dy=yy+.5f-y,d=sqrtf(dx*dx+dy*dy),a=cl(r+.5f-d,0,1);if(hollow)a*=cl(d-r+4.5f,0,1);if(a<=0)continue;float u=d/r,k=hollow?1:1.08f-.45f*u*u*u,hx=dx/r+.33f,hy=dy/r+.38f,wh=hollow?0:.8f*cl(1-(hx*hx+hy*hy)/.09f,0,1);
+  px(xx,yy,cl(lerp((col>>16)*k,255,wh),0,255),cl(lerp((col>>8&255)*k,255,wh),0,255),cl(lerp((col&255)*k,255,wh),0,255),a*al*256);}}
+static void glow(float x,float y,float R,int col,float g){for(int yy=cl(y-R,0,H-1);yy<cl(y+R,0,H);yy++)for(int xx=cl(x-R,0,W-1);xx<cl(x+R,0,W);xx++){float d=((xx-x)*(xx-x)+(yy-y)*(yy-y))/(R*R);if(d<1){float k=(1-d)*(1-d)*g;uint8_t*p=fb[yy][xx];p[0]=cl(p[0]+(col>>16)*k,0,255);p[1]=cl(p[1]+(col>>8&255)*k,0,255);p[2]=cl(p[2]+(col&255)*k,0,255);}}}
+int main(int c,char**v){mode=getenv("MODE")?atoi(getenv("MODE")):0;if(mode)loadov(getenv("OVR"));fin=atoi(getenv("FIN"));bst=atoi(getenv("BST"));spk=atoi(getenv("SPK"));var=atof(getenv("VAR"));int i=1;rs=atoi(v[i++])*7919+12345;mech=atoi(v[i++]);csides=atoi(v[i++]);style=atoi(v[i++]);armst=atoi(v[i++]);timbre=atoi(v[i++]);K=atoi(v[i++]);T=atof(v[i++]);Nmax=atoi(v[i++]);phi0=atof(v[i++]);omega=atof(v[i++]);grav=atof(v[i++]);root=atof(v[i++]);scale_id=atoi(v[i++]);bgc=strtol(v[i++],0,16);ringc=strtol(v[i++],0,16);char*wav=v[i++];int still=atoi(v[i++]);while(i<c)pal[npal++]=strtol(v[i++],0,16);
   for(int j=0;j<20;j++)rnd();mkcont();
-  float tail=(float[]){3.9,4.8,4.3,4.6,4.0,4.6,4.8,4.0,3.7,4.1}[fin],tc=(K-1)*T+.685f*T,tot=tc+tail;AN=tot*SR;AL=calloc(AN+10,4);AR=calloc(AN+10,4);
+  float tail=(float[]){3.9,4.8,4.3,4.6,4.0,4.6,4.8,4.0,3.7,4.1}[fin],tc=(K-1)*T+.685f*T,tot=tc+(tail+=mode?1.4f:0);AN=tot*SR;AL=calloc(AN+10,4);AR=calloc(AN+10,4);
   for(int y=0;y<H;y++)for(int x=0;x<W;x++){fb[y][x][0]=bgc>>16;fb[y][x][1]=bgc>>8;fb[y][x][2]=bgc;}
   static uint8_t bg0[H][W][4];memcpy(bg0,fb,sizeof fb);
   for(int k=0;k<ncv;k++)bar(cv[k],cv[k+1],.0055,1,ringc,1);memcpy(bg,fb,sizeof fb);
-  float sp=.62f;float r=.034f;N=3;for(int j=0;j<N;j++){float a=rnd()*6.28;X[j]=.5*cosf(a+j*2.1);Y[j]=.5*sinf(a+j*2.1);float b=rnd()*6.28;VX[j]=sp*cosf(b);VY[j]=sp*sinf(b);C[j]=0;}
-  int F=tot*30;float dt=1.f/30/SUB;int broke=0;int lastc=0,curc=0;float grow=powf(Nmax/3.f,1.f/K);arms(0);memcpy(ps,sg,sizeof sg);
+  float sp=.62f;float r=.034f;N=3;for(int j=0;j<N;j++){float a=rnd()*6.28;X[j]=.5*cosf(a+j*2.1);Y[j]=.5*sinf(a+j*2.1);float b=rnd()*6.28;VX[j]=sp*cosf(b);VY[j]=sp*sinf(b);C[j]=0;}if(mode==2)GD[0]=1;if(mode==3){N=npal*2;for(int j=0;j<N;j++){float a=2*PI*j/N+.6f;X[j]=.5f*cosf(a);Y[j]=.5f*sinf(a);float b=rnd()*6.28f;VX[j]=sp*cosf(b);VY[j]=sp*sinf(b);C[j]=j%npal;}}float N0=N;
+  int F=tot*30;float dt=1.f/30/SUB;int broke=0;int lastc=0,curc=0;float grow=powf(Nmax/N0,1.f/K);arms(0);memcpy(ps,sg,sizeof sg);
   int enclosed=0,crushed=0,cyc=0;float tb=0;
   for(int f=0;f<F;f++){clickn=0;
     for(int s=0;s<SUB;s++){float t=(f+(float)s/SUB)/30;curt=t;float p=t/T-floorf(t/T);int k=t/T;if(k!=cyc){cyc=k;crushed=0;}
@@ -210,17 +219,18 @@ int main(int c,char**v){fin=atoi(getenv("FIN"));bst=atoi(getenv("BST"));spk=atoi
       if(!act)enclosed=0;
       if(enclosed&&!crushed&&p>=.682){crushed=1;int nt=0;for(int j=0;j<N;j++)nt+=TR[j]>0;
         do curc=rnd()*npal;while(curc==lastc);lastc=curc;
-        int want=3*powf(grow,k+1);int sn=cl(want-(N-nt),nt+(nt>0),nt*4+2);if(!nt)sn=0;if(N-nt+sn>MAXB-1)sn=MAXB-1-(N-nt);
+        int want=k==K-1?Nmax:(int)(N0*powf(grow,k+1));int sn=cl(want-(N-nt),nt+(nt>0),k==K-1&&mode?MAXB:nt*4+2);int hit=0;static int qc[MAXB];if(!nt)sn=0;if(N-nt+sn>MAXB-1)sn=MAXB-1-(N-nt);
         static float qx[MAXB],qy[MAXB];int qn=0,w=0;for(int m=0;m<npo;m++){}
-        for(int j=0;j<N;j++){if(TR[j]){qx[qn]=X[j];qy[qn++]=Y[j];}else{X[w]=X[j];Y[w]=Y[j];VX[w]=VX[j];VY[w]=VY[j];C[w]=C[j];w++;}}
+        for(int j=0;j<N;j++){if(TR[j]){if(GD[j]){hit=1;GD[j]=0;}qc[qn]=C[j];qx[qn]=X[j];qy[qn++]=Y[j];}else{X[w]=X[j];Y[w]=Y[j];VX[w]=VX[j];VY[w]=VY[j];C[w]=C[j];GD[w]=GD[j];w++;}}
         N=w;float rad=((mech==10||mech==11)?.5f:1.05f)*sqrtf((float)sn/npo)*r+r*1.2f;float gx[2]={0},gy[2]={0};
-        for(int j=0;j<sn;j++){int e=rnd()*qn;float a=rnd()*2*PI,d=sqrtf(rnd());X[N]=qx[e]+rad*d*cosf(a);Y[N]=qy[e]+rad*d*sinf(a);float vv=sp*(.5f+1.1f*d)*(broke?1:1);VX[N]=vv*cosf(a);VY[N]=vv*sinf(a);
+        for(int j=0;j<sn;j++){int e=j<qn&&mode==3?j:(int)(rnd()*qn);float a=rnd()*2*PI,d=sqrtf(rnd());X[N]=qx[e]+rad*d*cosf(a);Y[N]=qy[e]+rad*d*sinf(a);float vv=sp*(.5f+1.1f*d)*(broke?1:1);VX[N]=vv*cosf(a);VY[N]=vv*sinf(a);
           if(bst==1){VX[N]=1.5f*cosf(a);VY[N]=1.5f*sinf(a);}
           else if(bst==2){int na=(mech==10||mech==11)?3:5;float aa=2*PI*floorf(rnd()*na)/na+phi0+k*.4f+(rnd()-.5f)*.16f,v5=.5f+1.4f*rnd();VX[N]=v5*cosf(aa);VY[N]=v5*sinf(aa);}
           else if(bst==3){float v5=.6f+.8f*d;VX[N]=v5*(.55f*cosf(a)-1.2f*sinf(a));VY[N]=v5*(.55f*sinf(a)+1.2f*cosf(a));}
           else if(bst==4){float aa=k*.9f+(rnd()<.5?0:PI)+(rnd()-.5f)*.5f,v5=.7f+1.2f*rnd();VX[N]=v5*cosf(aa);VY[N]=v5*sinf(aa);}
-          C[N++]=curc;}
-        memset(TR,0,sizeof TR);
+          GD[N]=0;C[N++]=mode==3?qc[e]:curc;}
+        if(hit){lives--;if(lives>0)GD[N-1]=1;else outpress=k+1;for(int z=0;z<3;z++)tone(t+.10f*z,note(12-3*z),.22,0,.22,1);}
+        memset(TR,0,sizeof TR);if(mode==3){memset(cnt,0,sizeof cnt);for(int j=0;j<N;j++)cnt[C[j]]++;int b=0;for(int j=0;j<npal;j++)if(cnt[j]>cnt[b])b=j;if(lead!=b&&cnt[b]>(lead<0?0:cnt[lead])){lead=b;lastlead=k+1;}}
         nfl=0;if(nt)for(int m=0;m<npo;m++){float x=0,y=0;for(int j=0;j<po[m].n;j++){x+=po[m].v[j].x/po[m].n;y+=po[m].v[j].y/po[m].n;}if((mech==10||mech==11)){float l=hypotf(x,y);x*=.5/l;y*=.5/l;}fl[nfl++]=(Fl){x,y,t,curc};}
         int d=5+k%10;if(k<K){tone(t,note(d),.20,0,.16,1);tone(t,note(d+2),.14,.3,.16,1);tone(t,note(d+4),.12,-.3,.2,1);boom(t,.42,62,.11);}
         if(k==K-1){broke=1;tb=t;nfr=0;for(int j=0;j<ncv;){int L=2+rnd()*5;if(j+L>ncv)L=ncv-j;V a=cv[j],b=cv[j+L];float mx=(a.x+b.x)/2,my=(a.y+b.y)/2;float s0=.6+1.3*rnd();if(nfr<200)fr[nfr++]=(Fr){{a.x-mx,a.y-my},{b.x-mx,b.y-my},mx,my,mx*s0+rnd()*.5-.25,my*s0+rnd()*.5-.25,0,rnd()*16-8};j+=L;}
@@ -269,9 +279,21 @@ int main(int c,char**v){fin=atoi(getenv("FIN"));bst=atoi(getenv("BST"));spk=atoi
     for(int j=0;j<nsk;j++){float a=1-(t-sk[j].t)/1.5f;if(a<=0)continue;float x=CX+sk[j].x*S,y=CY+sk[j].y*S,q=1.6f+2.6f*a;int cc=pal[sk[j].c];for(int yy=y-q-1;yy<=y+q+1;yy++)for(int xx=x-q-1;xx<=x+q+1;xx++)if(xx>=0&&yy>=0&&xx<W&&yy<H){float d=q+.5f-hypotf(xx+.5f-x,yy+.5f-y);if(d>0)px(xx,yy,cc>>16,cc>>8&255,cc&255,cl(d,0,1)*cl(a*1.6f,0,1)*256);}}
     if(broke)for(int j=0;j<nfr;j++){float a=cosf(fr[j].an),b=sinf(fr[j].an);V p={fr[j].x+fr[j].a.x*a-fr[j].a.y*b,fr[j].y+fr[j].a.x*b+fr[j].a.y*a},q={fr[j].x+fr[j].b.x*a-fr[j].b.y*b,fr[j].y+fr[j].b.x*b+fr[j].b.y*a};bar(p,q,.0045,1,ringc,1);}
     for(int e=ns-1;e>=0;e--){float al=broke&&fin!=0&&fin!=5?1-(t-tb)*2.8f:1;if(al>0)bar(sg[e].a,sg[e].b,sg[e].w,0,0,al);}
-    out(broke?1-ss(tail-1.6,tail-.15,t-tb):1);
+    if(mode){static float disp=3;static float dc[8];float u=broke?t-tb:-1,rv=ss(.55f,.95f,u);int pr=(int)cl(floorf((t-.5f*T)/T)+2,1,K);if(broke)pr=K;
+      if(mode==2){for(int j=0;j<N;j++)if(GD[j]){float x=CX+X[j]*S,y=CY+Y[j]*S;glow(x,y,46,0xFFB000,.75f);disc(x,y,17,0xFFC21A,1,0);}}
+      blit(0,CX,196,1);blit(1,CX,302,1);
+      if(mode==1){disp+=(N-disp)*.22f;if(N-disp<1.5f)disp=N;if(rv<1){num(3,(int)disp,CX,1450,1-rv,0);blit(2,CX,1546,1-rv);}
+        if(rv>0){glow(CX,CY,420,0,0);num(14,N,CX,CY,rv,0);blit(37,CX,CY+190,rv);blit(38,CX,1470,rv);}}
+      if(mode==2){for(int j=0;j<5;j++)disc(CX+(j-2)*78,1440,26,j<lives?0xFFC21A:0x6b5a2a,1,j>=lives);blit(2,CX,1510,1);
+        if(!lives)blit(60+outpress,CX,1590,1);else if(!broke)blit(39+pr,CX,1590,1);
+        if(rv>0&&lives)blit(37,CX,CY,rv);if(rv>0&&!lives)blit(38,CX,CY,rv);}
+      if(mode==3){memset(cnt,0,sizeof cnt);for(int j=0;j<N;j++)cnt[C[j]]++;int mx=1,wi=0;for(int j=0;j<npal;j++)if(cnt[j]>cnt[wi])wi=j;mx=cnt[wi];
+        for(int j=0;j<npal;j++){float y=1408+j*58;dc[j]+=((float)cnt[j]/mx-dc[j])*.2f;V a={(200-CX)/S,(y-CY)/S},b={(200+fmaxf(dc[j]*560,8)-CX)/S,(y-CY)/S};bar(a,b,.036f,1,pal[j],1);disc(160,y,20,pal[j],1,0);num(25,cnt[j],220+dc[j]*560,y,1,1);}
+        if(rv>0)blit(81+wi,CX,CY,rv);}
+    }
+    out(broke?(mode?1-ss(tail-.9f,tail-.1f,t-tb):1-ss(tail-1.6,tail-.15,t-tb)):1);
   }
-  fprintf(stderr,"N=%d len=%.1f\n",N,tot);
+  memset(cnt,0,sizeof cnt);for(int j=0;j<N;j++)cnt[C[j]]++;fprintf(stderr,"N=%d len=%.1f lives=%d out=%d lead=%d c=%d,%d,%d,%d\n",N,tot,lives,outpress,lastlead,cnt[0],cnt[1],cnt[2],cnt[3]);
   // master: soft limit
   float pk=0;for(int j=0;j<AN;j++){AL[j]=tanhf(AL[j]*1.7f);AR[j]=tanhf(AR[j]*1.7f);pk=fmaxf(pk,fmaxf(fabsf(AL[j]),fabsf(AR[j])));}
   int fo=SR*1.2;FILE*w=fopen(wav,"wb");uint32_t dl=AN*4,h[11]={0x46464952,36+dl,0x45564157,0x20746d66,16,0x00020001,SR,SR*4,0x00100004,0x61746164,dl};fwrite(h,4,11,w);

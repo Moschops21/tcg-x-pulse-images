@@ -7,3 +7,9 @@
 - Buffer allows 10 scheduled posts. Keep at most 8 on TikTok, so other automations always have room.
 - Add `--youtube` to `plan` for YouTube Shorts: one a day at 18:00 UK, the same video as that day's first TikTok. Buffer's free plan allows 1 Short per 24 hours.
 - If a press misses the balls, `render` retries by itself with a round, turning frame.
+
+## Daily challenge series (from 24 Dec 2026)
+- Each day's first TikTok slot and its YouTube Short are a numbered challenge round (`R1`, `R2`, ...): guess the number, gold ball with 5 lives, or colour battle. The second TikTok slot stays a plain video, as a comparison.
+- `make.py` picks the round's format from the date and `weights.json`. `review` updates that file from view counts; new weights must start after the last day already queued, because queued videos are already made.
+- Never change old entries in `weights.json`: that would change which round belongs to which day.
+- `font.ttf` is Archivo Black (SIL Open Font License, see font-LICENSE.txt).
