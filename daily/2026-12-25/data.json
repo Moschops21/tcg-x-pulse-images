@@ -1,0 +1,839 @@
+{
+ "edition": "Daily Pulse",
+ "stem": "uk-pokemon-daily-2026-12-25",
+ "date": "Fri 25 Dec 2026",
+ "footer": "Data: PulseTCG · Not financial advice",
+ "lead_sub": "The news moving the UK market",
+ "news": [
+  {
+   "when": "This week",
+   "source": "PulseTCG data",
+   "headline": "Nidorina PC promo up 80% in a week",
+   "impact": "Raw £24.67 → £44.49 on 44 sales; ACE 9 slabs −38% to £41.61.",
+   "tone": "up"
+  },
+  {
+   "when": "This week",
+   "source": "PulseTCG data",
+   "headline": "30th Celebration slabs and cases cool",
+   "impact": "Binder case −24% to £250; Lugia BGS 9.5 −26% to £167.",
+   "tone": "down"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "board",
+   "title": "Raw",
+   "accent": "cards",
+   "subtitle": "English · £10+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Nidorina PC promo",
+     "price": 44.49,
+     "change": 80.34,
+     "sales": 44,
+     "spark": [
+      24.67,
+      27.49,
+      32.04,
+      31.13,
+      36,
+      50.58,
+      44.49,
+      44.49
+     ]
+    },
+    {
+     "name": "M Manectric EX Secret",
+     "price": 17.77,
+     "change": 30.57,
+     "sales": 3,
+     "spark": [
+      13.61,
+      13.61,
+      16.08,
+      16.08,
+      16.08,
+      17.77,
+      17.77,
+      17.77
+     ]
+    },
+    {
+     "name": "Pecharunt ex SIR",
+     "price": 22.14,
+     "change": 26.51,
+     "sales": 3,
+     "spark": [
+      17.5,
+      17.5,
+      19.62,
+      19.62,
+      21.23,
+      22.14,
+      22.14,
+      22.14
+     ]
+    },
+    {
+     "name": "Doublade Cosmos Holo",
+     "price": 23.82,
+     "change": 23.36,
+     "sales": 3,
+     "spark": [
+      19.31,
+      22.66,
+      23.82,
+      23.82,
+      23.82,
+      23.82,
+      23.82,
+      23.82
+     ]
+    },
+    {
+     "name": "Terapagos ex SIR",
+     "price": 29.7,
+     "change": 23.08,
+     "sales": 19,
+     "spark": [
+      24.13,
+      22.84,
+      22.84,
+      28.93,
+      29.7,
+      29.7,
+      29.7,
+      29.7
+     ]
+    },
+    {
+     "name": "Fuecoco ex SIR",
+     "price": 10.31,
+     "change": 22.01,
+     "sales": 69,
+     "spark": [
+      8.45,
+      9.91,
+      9.77,
+      9.91,
+      9.9,
+      9.37,
+      10.31,
+      10.31
+     ]
+    },
+    {
+     "name": "Raikou ex SIR",
+     "price": 75.76,
+     "change": 21.98,
+     "sales": 31,
+     "spark": [
+      62.11,
+      66.97,
+      61.06,
+      65.51,
+      66.3,
+      73.76,
+      75.76,
+      75.76
+     ]
+    },
+    {
+     "name": "Pikachu ex Surging Sparks",
+     "price": 21.54,
+     "change": 21.69,
+     "sales": 9,
+     "spark": [
+      17.7,
+      18.04,
+      18.04,
+      17.18,
+      18.7,
+      19.27,
+      21.54,
+      21.54
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Mandibuzz Master Ball",
+     "price": 11.74,
+     "change": -24.26,
+     "sales": 3,
+     "spark": [
+      15.5,
+      13.79,
+      13.79,
+      13.79,
+      12.9,
+      12.9,
+      11.74,
+      11.74
+     ]
+    },
+    {
+     "name": "Vaporeon Master Ball",
+     "price": 22.21,
+     "change": -20.96,
+     "sales": 3,
+     "spark": [
+      28.1,
+      25.41,
+      25.41,
+      25.41,
+      24.72,
+      22.21,
+      22.21,
+      22.21
+     ]
+    },
+    {
+     "name": "Ditto 30th Anniv.",
+     "price": 10.72,
+     "change": -19.34,
+     "sales": 69,
+     "spark": [
+      13.29,
+      12.15,
+      11.74,
+      13.48,
+      11.43,
+      11.57,
+      10.72,
+      10.72
+     ]
+    },
+    {
+     "name": "M Rayquaza EX Celebrations",
+     "price": 26.05,
+     "change": -18.34,
+     "sales": 4,
+     "spark": [
+      31.9,
+      31.9,
+      31.9,
+      31.9,
+      29.99,
+      29.99,
+      26.05,
+      26.05
+     ]
+    },
+    {
+     "name": "TR Mewtwo ex UR",
+     "price": 12.67,
+     "change": -16.59,
+     "sales": 4,
+     "spark": [
+      15.19,
+      14.03,
+      13.98,
+      13.98,
+      13.98,
+      12.67,
+      12.67,
+      12.67
+     ]
+    },
+    {
+     "name": "Squirtle IR Stellar Crown",
+     "price": 49.2,
+     "change": -15.9,
+     "sales": 10,
+     "spark": [
+      58.5,
+      54.46,
+      56.03,
+      57.55,
+      52.12,
+      49.2,
+      49.2,
+      49.2
+     ]
+    },
+    {
+     "name": "TR Meowth IR",
+     "price": 15.71,
+     "change": -15.08,
+     "sales": 20,
+     "spark": [
+      18.5,
+      15.43,
+      15.85,
+      15.63,
+      15.81,
+      16.03,
+      15.71,
+      15.71
+     ]
+    },
+    {
+     "name": "N's Reshiram IR",
+     "price": 11.43,
+     "change": -14.7,
+     "sales": 11,
+     "spark": [
+      13.4,
+      14.56,
+      14.38,
+      13.75,
+      10.92,
+      11.14,
+      11.43,
+      11.43
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Graded",
+   "accent": "cards",
+   "subtitle": "English · £20+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Machamp Base 1st Ed",
+     "grade": "ACE 9",
+     "price": 173.68,
+     "change": 33.6,
+     "sales": 3,
+     "spark": [
+      130,
+      209.99,
+      209.99,
+      209.99,
+      209.99,
+      185,
+      173.68,
+      173.68
+     ]
+    },
+    {
+     "name": "Alakazam ex SIR 151",
+     "grade": "PSA 10",
+     "price": 280.55,
+     "change": 31.92,
+     "sales": 3,
+     "spark": [
+      212.67,
+      212.67,
+      212.67,
+      223.45,
+      280.55,
+      280.55,
+      280.55,
+      280.55
+     ]
+    },
+    {
+     "name": "Xerneas IR Chaos Rising",
+     "grade": "ACE 10",
+     "price": 27.67,
+     "change": 28.46,
+     "sales": 4,
+     "spark": [
+      21.54,
+      26.5,
+      26.5,
+      28.25,
+      28.25,
+      28.25,
+      27.67,
+      27.67
+     ]
+    },
+    {
+     "name": "MCX ex promo MEP023",
+     "grade": "ACE 10",
+     "price": 57.2,
+     "change": 24.84,
+     "sales": 8,
+     "spark": [
+      45.82,
+      44.11,
+      49.33,
+      46.93,
+      56.5,
+      56.5,
+      57.2,
+      57.2
+     ]
+    },
+    {
+     "name": "Squirtle IR Stellar Crown",
+     "grade": "ACE 9",
+     "price": 64.66,
+     "change": 22.53,
+     "sales": 3,
+     "spark": [
+      52.77,
+      50.21,
+      50.21,
+      54.7,
+      54.7,
+      54.7,
+      64.66,
+      64.66
+     ]
+    },
+    {
+     "name": "Mega Lucario ex promo",
+     "grade": "ACE 10",
+     "price": 30.72,
+     "change": 20.94,
+     "sales": 3,
+     "spark": [
+      25.4,
+      25.88,
+      30.72,
+      30.72,
+      30.72,
+      30.72,
+      30.72,
+      30.72
+     ]
+    },
+    {
+     "name": "Mimikyu PC promo",
+     "grade": "PSA 9",
+     "price": 62.83,
+     "change": 18.55,
+     "sales": 3,
+     "spark": [
+      53,
+      53.67,
+      57.33,
+      57.33,
+      57.33,
+      62.83,
+      62.83,
+      62.83
+     ]
+    },
+    {
+     "name": "Oricorio ex promo",
+     "grade": "PSA 10",
+     "price": 55.02,
+     "change": 14.89,
+     "sales": 6,
+     "spark": [
+      47.89,
+      54.25,
+      54.25,
+      52.86,
+      48.28,
+      54.23,
+      55.02,
+      55.02
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Nidorina PC promo",
+     "grade": "ACE 9",
+     "price": 41.61,
+     "change": -37.58,
+     "sales": 5,
+     "spark": [
+      66.66,
+      45,
+      45,
+      41.67,
+      43.33,
+      41.61,
+      41.61,
+      41.61
+     ]
+    },
+    {
+     "name": "Espeon ex 30th promo",
+     "grade": "ACE 10",
+     "price": 108.85,
+     "change": -26.43,
+     "sales": 4,
+     "spark": [
+      147.95,
+      136.97,
+      136.97,
+      136.97,
+      110.91,
+      108.85,
+      108.85,
+      108.85
+     ]
+    },
+    {
+     "name": "Lugia Classic Collection",
+     "grade": "BGS 9.5",
+     "price": 166.99,
+     "change": -25.87,
+     "sales": 3,
+     "spark": [
+      225.28,
+      186.67,
+      186.92,
+      186.92,
+      186.92,
+      186.92,
+      166.99,
+      166.99
+     ]
+    },
+    {
+     "name": "Arceus VSTAR Classic",
+     "grade": "ACE 10",
+     "price": 26.71,
+     "change": -22.62,
+     "sales": 3,
+     "spark": [
+      34.52,
+      34.52,
+      34.52,
+      26.71,
+      26.71,
+      26.71,
+      26.71,
+      26.71
+     ]
+    },
+    {
+     "name": "Toxtricity IR 30th",
+     "grade": "ACE 10",
+     "price": 24.88,
+     "change": -19.51,
+     "sales": 3,
+     "spark": [
+      30.91,
+      30.91,
+      30.91,
+      24.88,
+      24.88,
+      24.88,
+      24.88,
+      24.88
+     ]
+    },
+    {
+     "name": "Raikou ex SIR",
+     "grade": "ACE 10",
+     "price": 108.67,
+     "change": -18.32,
+     "sales": 8,
+     "spark": [
+      133.05,
+      133.05,
+      119.55,
+      119.55,
+      115.33,
+      113.67,
+      108.67,
+      108.67
+     ]
+    },
+    {
+     "name": "Jirachi ex SIR 30th",
+     "grade": "ACE 10",
+     "price": 41.71,
+     "change": -18.12,
+     "sales": 10,
+     "spark": [
+      50.94,
+      47.49,
+      50.23,
+      48.67,
+      49.49,
+      43.19,
+      41.71,
+      41.71
+     ]
+    },
+    {
+     "name": "Rayquaza-EX Classic",
+     "grade": "ACE 10",
+     "price": 46.92,
+     "change": -17.8,
+     "sales": 4,
+     "spark": [
+      57.08,
+      57.08,
+      57.08,
+      57.08,
+      49.7,
+      49.7,
+      46.92,
+      46.92
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Sealed",
+   "accent": "product",
+   "subtitle": "English · £5+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Perfect Order booster pack",
+     "price": 8.31,
+     "change": 40.85,
+     "sales": 3,
+     "spark": [
+      5.9,
+      5.71,
+      5.71,
+      5.71,
+      5.71,
+      8.31,
+      8.31,
+      8.31
+     ]
+    },
+    {
+     "name": "Greninja ex Battle Deck",
+     "price": 27.42,
+     "change": 26.48,
+     "sales": 4,
+     "spark": [
+      21.68,
+      28.48,
+      29.33,
+      29.33,
+      29.33,
+      29.33,
+      27.42,
+      27.42
+     ]
+    },
+    {
+     "name": "Pokémon Day 2027 Collection",
+     "price": 12.71,
+     "change": 20.36,
+     "sales": 6,
+     "spark": [
+      10.56,
+      10.56,
+      12.44,
+      12.44,
+      10.56,
+      12.71,
+      12.71,
+      12.71
+     ]
+    },
+    {
+     "name": "GO Dragonite VSTAR Deck Box",
+     "price": 96.4,
+     "change": 17.13,
+     "sales": 5,
+     "spark": [
+      82.3,
+      82.3,
+      82.3,
+      82.3,
+      82.3,
+      82.3,
+      96.4,
+      96.4
+     ]
+    },
+    {
+     "name": "Fossil 1st Ed booster pack",
+     "price": 522.49,
+     "change": 14.19,
+     "sales": 7,
+     "spark": [
+      457.55,
+      457.55,
+      556.93,
+      522.49,
+      522.49,
+      522.49,
+      522.49,
+      522.49
+     ]
+    },
+    {
+     "name": "Houndoom ex Battle Deck",
+     "price": 11.31,
+     "change": 12.76,
+     "sales": 3,
+     "spark": [
+      10.03,
+      11.62,
+      10.9,
+      10.9,
+      11.31,
+      11.31,
+      11.31,
+      11.31
+     ]
+    },
+    {
+     "name": "White Flare PC ETB",
+     "price": 163.77,
+     "change": 12.69,
+     "sales": 5,
+     "spark": [
+      145.33,
+      145,
+      147.33,
+      156.23,
+      163.77,
+      163.77,
+      163.77,
+      163.77
+     ]
+    },
+    {
+     "name": "30th Battle Deck case",
+     "price": 103.95,
+     "change": 12.6,
+     "sales": 3,
+     "spark": [
+      92.32,
+      92.32,
+      92.32,
+      92.32,
+      98.96,
+      103.95,
+      103.95,
+      103.95
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "30th Binder Collection case",
+     "price": 250.13,
+     "change": -23.97,
+     "sales": 4,
+     "spark": [
+      328.99,
+      328.99,
+      328.99,
+      328.99,
+      310.07,
+      250.13,
+      250.13,
+      250.13
+     ]
+    },
+    {
+     "name": "30th Costco 2-pack bundle",
+     "price": 117.04,
+     "change": -20.93,
+     "sales": 8,
+     "spark": [
+      148.02,
+      119.47,
+      112,
+      112,
+      112,
+      117.26,
+      117.04,
+      117.04
+     ]
+    },
+    {
+     "name": "Mega Darkrai ex tin",
+     "price": 23.98,
+     "change": -18.1,
+     "sales": 7,
+     "spark": [
+      29.28,
+      27.48,
+      27.48,
+      27.48,
+      24.78,
+      23.98,
+      23.98,
+      23.98
+     ]
+    },
+    {
+     "name": "Flowing Fists booster bundle",
+     "price": 31.64,
+     "change": -15.56,
+     "sales": 5,
+     "spark": [
+      37.47,
+      37.47,
+      30.26,
+      32.2,
+      32.2,
+      31.64,
+      31.64,
+      31.64
+     ]
+    },
+    {
+     "name": "Battle Academy 2024",
+     "price": 19.17,
+     "change": -15.21,
+     "sales": 3,
+     "spark": [
+      22.61,
+      22.61,
+      22.61,
+      22.61,
+      20.02,
+      19.17,
+      19.17,
+      19.17
+     ]
+    },
+    {
+     "name": "Delta Reign 3-pack (Seel)",
+     "price": 15.98,
+     "change": -13.01,
+     "sales": 9,
+     "spark": [
+      18.37,
+      18.37,
+      15.87,
+      15.32,
+      15.68,
+      15.68,
+      15.68,
+      15.98
+     ]
+    },
+    {
+     "name": "Ascended Heroes Pin Coll.",
+     "price": 43.56,
+     "change": -12.85,
+     "sales": 3,
+     "spark": [
+      49.98,
+      48.18,
+      48.18,
+      47.39,
+      43.56,
+      43.56,
+      43.56,
+      43.56
+     ]
+    },
+    {
+     "name": "Pitch Black booster bundle",
+     "price": 31.36,
+     "change": -12.3,
+     "sales": 10,
+     "spark": [
+      35.76,
+      35.03,
+      31.28,
+      30.28,
+      30.82,
+      31.36,
+      31.36,
+      31.36
+     ]
+    }
+   ]
+  }
+ ]
+}
