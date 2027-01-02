@@ -1,0 +1,846 @@
+{
+ "edition": "Daily Pulse",
+ "stem": "uk-pokemon-daily-2027-01-02",
+ "date": "Sat 2 Jan 2027",
+ "footer": "Data: PulseTCG · Not financial advice",
+ "lead_sub": "The news moving the UK market",
+ "news": [
+  {
+   "when": "30 Dec",
+   "source": "cbr.com",
+   "headline": "Flowing Fists B&B promos: Blastoise, Machamp",
+   "impact": "Celebrations Blastoise +36% to £18.49 this week.",
+   "tone": "up"
+  },
+  {
+   "when": "Mid-Dec",
+   "source": "soleretriever.com",
+   "headline": "Beckett joins PSA, CGC in gold Mega ban",
+   "impact": "MCX ex gold ACE 10 −31% to £632.77; PSA 9 −19%.",
+   "tone": "down"
+  },
+  {
+   "when": "This week",
+   "source": "PulseTCG",
+   "headline": "Delta Reign SIRs and older sealed climb",
+   "impact": "Aarune SIR +43% to £21.15; Astral Radiance box £425.",
+   "tone": "up"
+  }
+ ],
+ "slides": [
+  {
+   "kind": "board",
+   "title": "Raw",
+   "accent": "cards",
+   "subtitle": "English · £10+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Aarune SIR",
+     "price": 21.15,
+     "change": 42.71,
+     "sales": 24,
+     "spark": [
+      14.82,
+      16.82,
+      16.3,
+      17.08,
+      17.58,
+      21,
+      21.15,
+      21.15
+     ]
+    },
+    {
+     "name": "Kyogre PC promo",
+     "price": 48.06,
+     "change": 37.91,
+     "sales": 3,
+     "spark": [
+      34.85,
+      34.85,
+      34.85,
+      41.72,
+      41.72,
+      41.72,
+      48.06,
+      48.06
+     ]
+    },
+    {
+     "name": "Blastoise Celebrations",
+     "price": 18.49,
+     "change": 36.16,
+     "sales": 11,
+     "spark": [
+      13.58,
+      14.01,
+      14.01,
+      14.02,
+      14.02,
+      18.49,
+      18.49,
+      18.49
+     ]
+    },
+    {
+     "name": "Jigglypuff Shiny PAF",
+     "price": 17.76,
+     "change": 29.26,
+     "sales": 5,
+     "spark": [
+      13.74,
+      14.16,
+      14.16,
+      15.51,
+      16.21,
+      17.76,
+      17.76,
+      17.76
+     ]
+    },
+    {
+     "name": "Tatsugiri IR",
+     "price": 15.14,
+     "change": 27.33,
+     "sales": 5,
+     "spark": [
+      11.89,
+      11.89,
+      11.89,
+      11.89,
+      12.87,
+      14.64,
+      15.14,
+      15.14
+     ]
+    },
+    {
+     "name": "Pidgeot ex SIR",
+     "price": 19.99,
+     "change": 25.57,
+     "sales": 17,
+     "spark": [
+      15.92,
+      17,
+      17.65,
+      17.65,
+      18.29,
+      17.92,
+      19.99,
+      19.99
+     ]
+    },
+    {
+     "name": "Charizard VMAX DAA",
+     "price": 30.0,
+     "change": 25.47,
+     "sales": 5,
+     "spark": [
+      23.91,
+      24.99,
+      26.99,
+      26.99,
+      30,
+      30,
+      30,
+      30
+     ]
+    },
+    {
+     "name": "Mega Kangaskhan ex UR",
+     "price": 10.7,
+     "change": 24.27,
+     "sales": 10,
+     "spark": [
+      8.61,
+      8.61,
+      10.21,
+      10.33,
+      9.15,
+      9.58,
+      10.7,
+      10.7
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Zorua IR White Flare",
+     "price": 18.24,
+     "change": -24.19,
+     "sales": 5,
+     "spark": [
+      24.06,
+      24.06,
+      24.06,
+      22.72,
+      19.2,
+      18.24,
+      18.24,
+      18.24
+     ]
+    },
+    {
+     "name": "Articuno IR",
+     "price": 14.46,
+     "change": -20.15,
+     "sales": 12,
+     "spark": [
+      18.11,
+      18.11,
+      17.05,
+      14.88,
+      14.88,
+      15.1,
+      14.46,
+      14.46
+     ]
+    },
+    {
+     "name": "Pikachu ex PRE Hyper Rare",
+     "price": 32.69,
+     "change": -19.16,
+     "sales": 6,
+     "spark": [
+      40.44,
+      41.89,
+      41.59,
+      41.59,
+      41.59,
+      37.37,
+      32.69,
+      32.69
+     ]
+    },
+    {
+     "name": "Ditto 30th Anniv.",
+     "price": 12.57,
+     "change": -16.7,
+     "sales": 53,
+     "spark": [
+      15.09,
+      12.62,
+      11.02,
+      12.55,
+      10.78,
+      10.98,
+      12.57,
+      12.57
+     ]
+    },
+    {
+     "name": "Lillie's Determination UR",
+     "price": 16.46,
+     "change": -15.93,
+     "sales": 11,
+     "spark": [
+      19.58,
+      19.58,
+      20.53,
+      17.81,
+      17.11,
+      16.46,
+      16.46,
+      16.46
+     ]
+    },
+    {
+     "name": "Charizard VSTAR Rainbow",
+     "price": 44.55,
+     "change": -15.46,
+     "sales": 4,
+     "spark": [
+      52.7,
+      47.5,
+      47.5,
+      47.5,
+      45,
+      44.55,
+      44.55,
+      44.55
+     ]
+    },
+    {
+     "name": "Salamence ex SIR",
+     "price": 36.84,
+     "change": -15.43,
+     "sales": 9,
+     "spark": [
+      43.56,
+      38.72,
+      36.31,
+      36.31,
+      39.67,
+      36.84,
+      36.84,
+      36.84
+     ]
+    },
+    {
+     "name": "Kyurem ex SIR",
+     "price": 37.07,
+     "change": -14.39,
+     "sales": 4,
+     "spark": [
+      43.3,
+      43.3,
+      45.58,
+      43.76,
+      37.07,
+      37.07,
+      37.07,
+      37.07
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Graded",
+   "accent": "cards",
+   "subtitle": "English · £20+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Gengar Legend Maker",
+     "grade": "ACE 8",
+     "price": 272.49,
+     "change": 73.89,
+     "sales": 3,
+     "spark": [
+      156.7,
+      156.7,
+      234.99,
+      272.49,
+      272.49,
+      272.49,
+      272.49,
+      272.49
+     ]
+    },
+    {
+     "name": "Kabuto Fossil 1st Ed",
+     "grade": "PSA 9",
+     "price": 93.32,
+     "change": 35.86,
+     "sales": 3,
+     "spark": [
+      68.69,
+      75.15,
+      78.96,
+      89.99,
+      93.32,
+      93.32,
+      93.32,
+      93.32
+     ]
+    },
+    {
+     "name": "Gengar ex SIR 30th",
+     "grade": "ACE 10",
+     "price": 103.05,
+     "change": 32.34,
+     "sales": 20,
+     "spark": [
+      77.87,
+      91.36,
+      88.5,
+      83.53,
+      88.73,
+      99.49,
+      103.05,
+      103.05
+     ]
+    },
+    {
+     "name": "Mimikyu 25th promo",
+     "grade": "ACE 10",
+     "price": 108.97,
+     "change": 28.15,
+     "sales": 3,
+     "spark": [
+      85.03,
+      101.8,
+      101.8,
+      101.8,
+      108.97,
+      108.97,
+      108.97,
+      108.97
+     ]
+    },
+    {
+     "name": "Charizard Base Unlimited",
+     "grade": "PSA 1",
+     "price": 273.31,
+     "change": 26.04,
+     "sales": 3,
+     "spark": [
+      216.84,
+      239.9,
+      239.9,
+      239.9,
+      266.63,
+      273.31,
+      273.31,
+      273.31
+     ]
+    },
+    {
+     "name": "Pikachu ex SSP UR",
+     "grade": "ACE 9",
+     "price": 28.41,
+     "change": 24.82,
+     "sales": 3,
+     "spark": [
+      22.76,
+      26,
+      28.41,
+      28.41,
+      28.41,
+      28.41,
+      28.41,
+      28.41
+     ]
+    },
+    {
+     "name": "Chimchar MEP041",
+     "grade": "ACE 10",
+     "price": 25.61,
+     "change": 24.56,
+     "sales": 6,
+     "spark": [
+      20.56,
+      20.56,
+      20.56,
+      20.01,
+      21.05,
+      22.84,
+      25.61,
+      25.61
+     ]
+    },
+    {
+     "name": "Lillie's Determination UR",
+     "grade": "ACE 10",
+     "price": 26.66,
+     "change": 20.63,
+     "sales": 6,
+     "spark": [
+      22.1,
+      26.53,
+      26.53,
+      26.53,
+      26.66,
+      26.66,
+      26.66,
+      26.66
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Mega Charizard X ex MHR",
+     "grade": "ACE 10",
+     "price": 632.77,
+     "change": -31.02,
+     "sales": 3,
+     "spark": [
+      917.28,
+      917.28,
+      534.62,
+      534.62,
+      534.62,
+      632.77,
+      632.77,
+      632.77
+     ]
+    },
+    {
+     "name": "Bulbasaur IR 151",
+     "grade": "PSA 9",
+     "price": 52.81,
+     "change": -30.04,
+     "sales": 4,
+     "spark": [
+      75.49,
+      75.49,
+      78.7,
+      62.89,
+      52.81,
+      52.81,
+      52.81,
+      52.81
+     ]
+    },
+    {
+     "name": "Pikachu ex SSP UR",
+     "grade": "PSA 10",
+     "price": 112.3,
+     "change": -24.8,
+     "sales": 3,
+     "spark": [
+      149.33,
+      120.09,
+      120.09,
+      120.09,
+      120.09,
+      120.09,
+      112.3,
+      112.3
+     ]
+    },
+    {
+     "name": "Cynthia's Spiritomb IR",
+     "grade": "ACE 10",
+     "price": 22.35,
+     "change": -23.43,
+     "sales": 3,
+     "spark": [
+      29.19,
+      23.84,
+      23.84,
+      22.35,
+      22.35,
+      22.35,
+      22.35,
+      22.35
+     ]
+    },
+    {
+     "name": "Marill IR",
+     "grade": "PSA 10",
+     "price": 39.25,
+     "change": -21.63,
+     "sales": 4,
+     "spark": [
+      50.08,
+      42.08,
+      39.25,
+      39.25,
+      39.25,
+      39.25,
+      39.25,
+      39.25
+     ]
+    },
+    {
+     "name": "Rowlet IR",
+     "grade": "PSA 10",
+     "price": 44.26,
+     "change": -19.53,
+     "sales": 4,
+     "spark": [
+      55,
+      55,
+      45.5,
+      45.5,
+      44.26,
+      44.26,
+      44.26,
+      44.26
+     ]
+    },
+    {
+     "name": "Mega Charizard X ex MHR",
+     "grade": "PSA 9",
+     "price": 208.78,
+     "change": -18.5,
+     "sales": 3,
+     "spark": [
+      256.16,
+      240.07,
+      240.07,
+      225.99,
+      225.99,
+      225.99,
+      208.78,
+      208.78
+     ]
+    },
+    {
+     "name": "Birthday Pikachu CEL",
+     "grade": "PSA 9",
+     "price": 38.05,
+     "change": -16.67,
+     "sales": 3,
+     "spark": [
+      45.66,
+      45.66,
+      45.66,
+      40.34,
+      40.34,
+      38.05,
+      38.05,
+      38.05
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "title": "Sealed",
+   "accent": "product",
+   "subtitle": "English · £5+ · 3+ sales · 7-day change",
+   "up": [
+    {
+     "name": "Brilliant Stars B&B Stadium",
+     "price": 123.93,
+     "change": 35.99,
+     "sales": 11,
+     "spark": [
+      91.13,
+      102.27,
+      123.04,
+      123.04,
+      122.87,
+      123.93,
+      123.93,
+      123.93
+     ]
+    },
+    {
+     "name": "Astral Radiance Booster Box",
+     "price": 425.08,
+     "change": 32.4,
+     "sales": 7,
+     "spark": [
+      321.05,
+      319.19,
+      333.75,
+      333.75,
+      333.75,
+      397.36,
+      425.08,
+      425.08
+     ]
+    },
+    {
+     "name": "Chilling Reign Sleeved Pack",
+     "price": 12.37,
+     "change": 24.57,
+     "sales": 5,
+     "spark": [
+      9.93,
+      9.93,
+      9.93,
+      9.93,
+      10.62,
+      10.62,
+      12.37,
+      12.37
+     ]
+    },
+    {
+     "name": "Mega Zygarde ex Premium",
+     "price": 50.76,
+     "change": 18.46,
+     "sales": 10,
+     "spark": [
+      42.85,
+      44.3,
+      44.3,
+      44.3,
+      43.14,
+      47.31,
+      50.76,
+      50.76
+     ]
+    },
+    {
+     "name": "30th Celebration PC ETB",
+     "price": 149.03,
+     "change": 17.29,
+     "sales": 206,
+     "spark": [
+      127.06,
+      141.79,
+      143.64,
+      154.29,
+      144.13,
+      145.18,
+      153.05,
+      153.82
+     ]
+    },
+    {
+     "name": "Pokémon GO Pin (Bulbasaur)",
+     "price": 43.4,
+     "change": 17.23,
+     "sales": 4,
+     "spark": [
+      37.02,
+      42.33,
+      42.33,
+      40.17,
+      40.17,
+      40.17,
+      43.4,
+      43.4
+     ]
+    },
+    {
+     "name": "151 Zapdos ex Collection",
+     "price": 105.58,
+     "change": 16.44,
+     "sales": 4,
+     "spark": [
+      90.67,
+      91.96,
+      96.85,
+      104.02,
+      104.02,
+      104.02,
+      105.58,
+      105.58
+     ]
+    },
+    {
+     "name": "Celebrations PC ETB",
+     "price": 405.07,
+     "change": 12.69,
+     "sales": 6,
+     "spark": [
+      359.47,
+      359.47,
+      359.47,
+      360.57,
+      372.84,
+      400.31,
+      405.07,
+      405.07
+     ]
+    }
+   ],
+   "down": [
+    {
+     "name": "Pokémon Day 2027 Collection",
+     "price": 17.15,
+     "change": -26.27,
+     "sales": 9,
+     "spark": [
+      23.26,
+      23.26,
+      21.31,
+      21.31,
+      18,
+      17.15,
+      17.15,
+      17.15
+     ]
+    },
+    {
+     "name": "Pitch Black Booster Pack",
+     "price": 5.16,
+     "change": -21.94,
+     "sales": 3,
+     "spark": [
+      6.61,
+      6.61,
+      6.21,
+      6.21,
+      6.21,
+      5.16,
+      5.16,
+      5.16
+     ]
+    },
+    {
+     "name": "Mega Evo Booster Bundle",
+     "price": 36.74,
+     "change": -16.08,
+     "sales": 5,
+     "spark": [
+      43.78,
+      43.78,
+      43.78,
+      43.78,
+      43.78,
+      44.59,
+      44.59,
+      36.74
+     ]
+    },
+    {
+     "name": "30th Celebration Posters",
+     "price": 21.79,
+     "change": -15.41,
+     "sales": 56,
+     "spark": [
+      25.76,
+      22.34,
+      22.74,
+      23.95,
+      23.27,
+      25.82,
+      21.79,
+      21.79
+     ]
+    },
+    {
+     "name": "SM Trainer Kit Sandslash",
+     "price": 11.31,
+     "change": -12.6,
+     "sales": 3,
+     "spark": [
+      12.94,
+      12.94,
+      11.05,
+      11.05,
+      11.31,
+      11.31,
+      11.31,
+      11.31
+     ]
+    },
+    {
+     "name": "Chaos Rising Booster Pack",
+     "price": 5.73,
+     "change": -11.85,
+     "sales": 5,
+     "spark": [
+      6.5,
+      6.14,
+      6.37,
+      6.37,
+      6.11,
+      5.73,
+      5.73,
+      5.73
+     ]
+    },
+    {
+     "name": "Evolving Skies Booster Box",
+     "price": 1894.12,
+     "change": -11.52,
+     "sales": 8,
+     "spark": [
+      2140.71,
+      2039.92,
+      2024.21,
+      2024.21,
+      2024.21,
+      2007.48,
+      1894.12,
+      1894.12
+     ]
+    },
+    {
+     "name": "Phantasmal Flames Blister",
+     "price": 10.24,
+     "change": -11.19,
+     "sales": 3,
+     "spark": [
+      11.53,
+      11.53,
+      11.53,
+      10.24,
+      10.24,
+      10.24,
+      10.24,
+      10.24
+     ]
+    }
+   ]
+  }
+ ]
+}
